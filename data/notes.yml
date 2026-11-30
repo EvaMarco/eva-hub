@@ -20,9 +20,6 @@
 12643:
   next: 'Relates #12134. Test e2e de anidadas hecho (1703cf46b4, falta push). Solo falta que diseño decida la selección mixta'
   waiting: design
-12508:
-  next: 'Base staging, milestone 2.20.0 (movida desde develop 2026-11-12). Diseño: esperamos'
-  waiting: design
 12580:
   status: hidden
   next: 'Se sigue en la tarea de #12580'
