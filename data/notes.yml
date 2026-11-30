@@ -5,229 +5,240 @@
 #
 # A PR with no entry shows only what GitHub says. Entries for merged or
 # closed PRs are ignored; delete them whenever.
-
-
-
-
-
-
-
-
-
 13122:
+  status: done
   next: 'Cierra #10710: apóstrofos en el nombre de familia. F1 y F2 resueltos 26-11. Rebasada sobre develop 27-11 (sin merges; conflicto en runner.cljs resuelto): todo el CI en verde. Esperando la revisión de Luis.'
-  waiting: review
+
 12643:
   next: 'Relates #12134. Test e2e de anidadas hecho (1703cf46b4, falta push). Solo falta que diseño decida la selección mixta'
   waiting: design
+
 12580:
   status: hidden
   next: 'Se sigue en la tarea de #12580'
+
 12134:
   status: hidden
   next: 'Se sigue en la PR #12643'
-11951:
-  next: Esperando respuesta a mi comentario de la cursiva (2026-10-15); niwinz de vacaciones
-  waiting: review
+
 10998:
   next: 'wi-fa. 23-11 2ª revisión: E1-E3, issue (#13231) y rebase resueltos. Pedido F1 (test Playwright estable: esperas, comprobar el reorden, que falle en develop), F2 (comentario «dont», umbral 10 compartido), F3 (fixture minificado). CI aprobado. Esperando al autor.'
   status: waiting
+
 12377:
   status: hidden
   next: Se sigue en la tarea del Grupo 2
-12705:
-  next: 'Ready, asignada a Luis, 2.21.0. Rebase sobre develop subido 2026-11-12 (conflicto con #12892: Invitations solo para admins)'
-  waiting: review
-12708:
-  next: Rebase sobre develop (conflictos en specs visuales) y ready + asignada a Luis (2026-11-12)
-  waiting: review
+
 12658:
   next: 'diip3sh. Cambios pedidos 12-11 (rebase de los .po, test de on-copied, bloquear doble clic) + 19-11 abrir issue y enlazarla (CI la exige). Milestone 2.21.0. Cuando se mergee, pedir a kirintea que #12848 haga rebase y use copy-text.'
   status: waiting
+
 12999:
   next: 'Revisada y probada 2026-11-12: mínimo 76 en una constante (título 44 + fila 32) y un test.'
   status: waiting
+
 12836:
   next: '2026-11-11: el submenú se sale por la derecha (delta-x fijo en 250), formato del commit, capturas. El issue #12320 espera a diseño.'
   status: waiting
+
 12941:
-  next: 'Base staging, 2.20.0. CI en verde; etiqueta no issue required puesta el 20-11 (solo Relates to #12580) y comentario de relación en #12580. Falta la aprobación de niwinz. Cuando salga a producción, ver si los bucles siguen.'
-  waiting: review
-12965:
-  next: 'Aprobada 2026-11-12 (foco, Escape y menores resueltos; sugerencia: nombre del campo de URL). Idea para más adelante: componente DS anclado (popover-dialog*)'
   status: done
+  next: 'Base staging, 2.20.0. CI en verde; etiqueta no issue required puesta el 20-11 (solo Relates to #12580) y comentario de relación en #12580. Falta la aprobación de niwinz. Cuando salga a producción, ver si los bucles siguen.'
+
 12847:
   next: 'Pasa al equipo de performance (2026-11-13); ya no es nuestra'
   status: hidden
+
 11648:
   next: Asignada, milestone 2.21.0. Pendiente de una reunión (2026-11-10).
   status: waiting
+
 13064:
+  status: done
   next: 'History y Escape (Pranav, externo, develop, 2.21.0). 2ª revisión 27-11: M1, M2 y S1–S3 resueltos (F1 opcional: selector "button" suelto). M1 probado en local, pasos 1–7 OK. Aprobada 27-11 y rebasada; falta aprobar el CI del nuevo head (Approve and run workflows) y mergear con squash en verde. Luego #12500 a Product review.'
-  status: waiting
-  waiting: ci
-12437:
-  next: 'floscr (externo: la mergeamos nosotros). Aprobada tras el visto bueno de hirunatan, milestone cambiado a 2.21.0, checks obligatorios relanzados y mergeada el 20-11. Follow-up: #13226 (get-active-token-sets duplica get-active-sets).'
-  status: done
-13067:
-  next: 'Aprobada 16-11; Florian añadió las dos sugerencias (set anidado y spec propia) el 17-11. Nada pendiente.'
-  status: done
+
 12993:
   next: 'Cambios pedidos 2026-11-12: sin width/height todos los cursores del canvas desaparecen (probado en Ubuntu con varios tamaños de cursor); no sigue el tamaño del sistema. Asignada a Eva y niwinz'
   status: waiting
+
 13138:
   next: 'Mía (#12474, foco en página nueva). Aprobada por luisddm y mergeada 26-11; #12474 en Product review.'
   status: done
+
 13145:
   next: 'Draft, cierra #12429 (rehace #13048): librerías compartidas rotas siguen conectadas y salen con 0. Rebasada 23-11 sobre staging (conflictos en runner.cljs y rpc_file_test.clj resueltos, tests OK); falta force-push. Revisión con niwinz el 24-11.'
   status: waiting
   waiting: other
+
 11892:
   next: 'niwinz, staging. 24-11: aprobada (F1–F5 y N2 resueltos). Detalle menor enviado a niwinz por chat: el test nginx-entrypoint no corre en CI. La mergea él.'
   status: done
-12960:
-  next: 'pabloalba, staging, urgente. F1 (orden de la migración 0038) y F2 (changelog de plugins) corregidos en 62b4b0a17b; aprobada el 20-11. La mergea pabloalba cuando acabe el CI.'
-  status: done
-13147:
-  next: 'Alotor: plugins internos bloqueados. Mi duda del dominio era errónea (el plugin vive en la app y manage:delete solo manda a la papelera). Eva le avisó del milestone. Sin revisión publicada.'
-  status: waiting
+
 13087:
   next: 'luisddm: edición en lote de colores. Aprobada 18-11; checks Require relanzados 19-11, todo en verde. Luis de vacaciones: la mergea él (puede aplicar o no M1/S1).'
   status: done
+
 13069:
   next: 'luisddm: contenido ajustado bajo las reglas. M1 y M4 resueltos; aprobada 23-11. Ya actualizó la captura de BUG 13822 (solo cambia el png); CI en marcha. La mergea él.'
   status: done
-12675:
-  next: 'alvorithm (validación add-page sin id). Revisada 19-11: aprobar con F1-F3 menores (test en common, casos soft no prueban nada, milestone/squash). Eva preguntó por qué no tiene milestone y sigue en backlog; esperar su respuesta antes de publicar.'
-  status: waiting
+
 12667:
+  status: done
   next: 'alvorithm (safe.directory). Sin milestone y en backlog; Eva preguntó si está lista. Esperar antes de revisar.'
-  status: waiting
-12995:
-  next: 'pabloalba (auto-grow en copias, staging 2.20.0). Aprobada 19-11 (F1-F3). El CI falla en sus tests nuevos: clear-thumbnail sin aridad 4 tras cambios en staging. Le toca a Pablo; la mergea él.'
-  status: done
-13057:
-  next: 'mgr-punith (externo; nombres largos en el modal de librerías, #12812). Aprobada y mergeada 19-11.'
-  status: done
-13157:
-  next: 'OowhitecatoO (externo; idioma chino del navegador, #13161). Aprobada y mergeada 19-11.'
-  status: done
-13158:
-  next: 'OowhitecatoO (externo; locales de fecha, #13162). Aprobada y mergeada 19-11.'
-  status: done
-10170:
-  next: 'filipsajdak (externo; enlace estable a tableros, #4584/#13184). Nuevo commit :recycle: (selected-board-ids) probado en local y re-aprobado 19-11; CI aprobado y corriendo. Mergear cuando esté en verde.'
-  status: waiting
-  waiting: ci
+
 11185:
   next: '0xTHAC0 (externo). Cerrada 19-11 como duplicado de #11624 (ya quitó las llamadas por fichero); Rejected en Main. Pendiente: niwinz decide #10587 y #10601 (sobran por lo mismo).'
   status: hidden
+
 12621:
   next: 'pvrt (externo; modo compacto). Cerrada 19-11 y Rejected: sin issue ni imágenes; que siga el procedimiento (issue + diseño).'
   status: hidden
-12921:
-  next: 'filipsajdak (externo; por qué no se puede desconectar una librería). Hizo los cambios de diseño; mergeamos develop (conflicto en runner.cljs), probada en local y aprobada 19-11, CI aprobado. Mergear cuando esté en verde.'
-  status: waiting
-  waiting: ci
+
 12198:
   next: 'WEBERRUSS-Studio (externo; ocultar interfaz del visor). Diseño da el OK (icono ojo) el 23-11. Request changes 23-11: rebase sobre develop (header ya en DS, #12523) + icon-button*. Esperando al autor.'
   status: waiting
+
 13237:
   next: 'Mía (#13223, tooltip en nombres de librería cortados). Mergeada 24-11 (aprobada por hirunatan). Falta pasar #13223 a Product review.'
   status: done
+
 13169:
+  status: done
   next: 'Alotor (file.features + isWasmRenderer para plugins/MCP), staging 2.20.0. Aprobada 23-11 con F1 (prefijo CHANGELOG) y F2 (ejemplo con null). QA y staging hablados con él. La mergea él.'
-  status: waiting
+
 13200:
+  status: done
   next: 'myfunnyandy. Cambios hechos (solo en/es.po, tests, toast, viewers en sidebar). Pendiente: aprobar.'
-  waiting: me
+
 13251:
   next: 'Mía (#13250). Aprobada por pabloalba y mergeada 26-11; #13250 en Product review.'
   status: done
+
 13253:
   next: 'Mía (#13252, editor de texto v1 guarda text-decoration nil; causa de #12463). Mergeada 24-11 (915d405a9c, aprobada por hirunatan). Revisados 60 informes: los 20 de text-decoration nil vienen todos del editor v1. Falta pasar #13252 a Product review.'
   status: done
+
 13256:
   next: 'Mía (#13255). Mergeada 26-11; #13255 en Product review.'
   status: done
+
 13242:
   next: 'floscr (externo, develop, 2.21.0): seguimiento de #13210 (solo tests). Aprobada 23-11, rebasada y mergeada 27-11.'
   status: done
+
 13262:
   next: 'Mía (#13261, degradado vacío en el trazo; causa de #12463). Mergeada 24-11 (aprobada por hirunatan). Falta pasar #13261 a Product review.'
   status: done
+
 13264:
   next: 'Mía (#13263, trazo sin color en booleanos; causa de #12463). Mergeada 24-11 (271f5af784) tras arreglar la causa (:strokes en bool). Falta pasar #13263 a Product review.'
   status: done
+
 13266:
   next: 'Mía (#13265, padding parcial {:p1 N}; causa de #12463). Mergeada 24-11 (aprobada por luisddm). Falta pasar #13265 a Product review.'
   status: done
+
 13275:
   next: 'Mía (DS botones #12376): botón Export del menú de exportación. Aprobada por luisddm y mergeada 26-11.'
   status: done
+
 13278:
   next: 'Mía (DS botones #12376): toggles de Measures. Aprobada por luisddm y mergeada 26-11.'
   status: done
+
 13284:
   next: 'Mía (DS botones #12376): botón del diálogo de pedir acceso. Aprobada por luisddm y mergeada 26-11.'
   status: done
+
 13294:
   next: 'Mía (DS #12376/#12377): X e iconos del aviso de progreso del dashboard. Aprobada por luisddm y mergeada 27-11.'
   status: done
+
 13300:
+  status: done
   next: 'Mía (DS #12376/#12377): select de modo del colorpicker. Aprobada por luisddm; conflicto en el spec visual. Rebase cuando se mergee #13305 (mismo conflicto: bloque antes de Shortcuts panel).'
-  waiting: me
+
 13305:
+  status: done
   next: 'Mía (DS #12376/#12377): tipo de sombra. Aprobada por luisddm; rebasada sobre develop 27-11 tras mergear #13308 y subida (67aaa9537c). CI en marcha; mergear en verde.'
-  waiting: ci
+
 13308:
   next: 'Mía (DS #12376/#12377): selects de Constraints. Aprobada por luisddm y mergeada 27-11.'
   status: done
+
 13311:
   next: 'Mía (DS #12376/#12377): variante de fuente. Aprobada por luisddm y mergeada 27-11.'
   status: done
+
 13309:
   next: 'Mía (#13303, atajos de opacidad sin tecla por defecto). Mergeada 26-11. Falta pasar #13303 a Product review.'
   status: done
+
 13313:
   next: 'Mía (#13312, Selected colors con imagen en texto). Mergeada 25-11; #13312 en Product review.'
   status: done
+
 12961:
   next: 'pabloalba (validar y reparar propiedades de variante). Revisada 25-11: aprobada con dos comentarios. La mergea él.'
   status: done
+
 13321:
   next: 'Mía: test de padding de tokens de dimensión que tenía develop en rojo. Mergeada 25-11 (aprobada por luisddm).'
   status: done
+
 13325:
   next: 'Mía (#13324, transform-inverse desbordado al aplastar un path lejos del origen; causa de #12463). Mergeada 25-11 (aprobada por pabloalba); #13324 en Product review. Nota de Pablo sobre rotaciones añadida a #13326.'
   status: done
+
 13334:
   next: 'Mía (#13327, pegar SVG antiguo con atributos inválidos). Mergeada 25-11 (aprobada por niwinz); #13327 en Product review.'
   status: done
+
 13337:
   next: 'Mía (#13336). Aprobada por niwinz y pabloalba, mergeada 26-11. Falta pasar #13336 a Product review.'
   status: done
+
 13354:
-  next: 'Mía (#13341, formas con puntos planos rompen el layout flex). staging, 2.20.0. CI en verde tras relanzarlo 26-11. Esperando revisión.'
+  next: 'Mía (#13341, formas con puntos planos), staging 2.20.0. 30-11: test del bot (F1, grid con filas planas) subido en d238381304; Luis avisado. Esperando su revisión.'
   waiting: review
+
 13236:
-  next: 'Alotor (tokens lazy). 2ª revisión 27-11: F1–F9 resueltos; cambios pedidos solo por F10 (tres helpers de test con !), F11 y F12 opcionales. Common Tests rojo por develop (#13374). Esperando al autor.'
-  status: waiting
+  status: hidden
+  next: 'Mergeada 30-11 y revertida (ad8c6c09b2); se sigue en #13425.'
+
 13290:
   next: 'pabloalba (reparar mains perdidos). 2ª revisión 27-11: F1–F3 resueltos, aprobada. La mergea él.'
   status: done
+
 13351:
   next: 'pabloalba (SVG subidos fuera de los boards de variantes, #13338). Aprobada 26-11; el commit enmendado después solo añade el caso del tablero que falta en su padre, con test. Sigue aprobada. La mergea él.'
   status: done
+
 13371:
+  status: done
   next: 'Mía (#13369, el panel de diseño rompe si borran el path que editas; clase 34 de la herramienta de errores). staging, 2.20.0. Revisión propia: F2 renombrado (130c9f0097), F1 a #13372 (2.21). Esperando revisión.'
-  waiting: review
+
 13135:
   next: 'niwinz (clave secreta explícita y claves en archivo), staging 2.20.0. 2ª revisión 27-11: F1–F3 resueltos, aprobada con F4 opcional (párrafo de la guía de actualización). La mergea él.'
   status: done
+
 13374:
   next: 'Mía: develop en rojo (repair_test tras el merge a0bbafaf12). Mergeada 27-11.'
   status: done
+
 13394:
-  next: 'Mía (#13391, botones de tamaño sin marcar en boards flex nuevos e hijos; también selección mixta). develop, 2.21.0, WG adoption. Dos revisiones propias (aprobada). Capturas adjuntadas; esperando revisión.'
+  next: 'Mía (#13391, botones de tamaño en boards flex nuevos), develop 2.21.0. Capturas añadidas 30-11. Esperando revisión.'
   waiting: review
+
+13417:
+  next: 'Mía: test flaky de develop (logout de persistence_test que caía en pointer-map-test, visto en #13236). develop, 2.21.0, no issue required. Esperando revisión.'
+  waiting: review
+
+13425:
+  next: 'Reaplica #13236 (revertida en ad8c6c09b2); autor Alotor. develop, 2.21.0. Ojo: vuelve a activar token-values/v1 (feature de archivo, BD compartida con staging).'
+  waiting: other
+
+13296:
+  status: done
+  next: 'pabloalba (reparar componente vivo sin main), staging 2.20.0. Aprobada 30-11 con F1 opcional; probada en local y comentario con la duda de la resincronización del cliente. La mergea él.'
+
