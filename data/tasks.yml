@@ -451,7 +451,7 @@
   links:
   - '#12377'
   - '#12375'
-  note: Plan en .agents/plans/2026-10-27-ds-selects.md (revisado dos veces). 30 usos en 17 archivos, fm/select incluido (8 formularios). El resto de áreas espera a que se mergee el lote de botones.
+  note: 'Plan en .agents/plans/2026-10-27-ds-selects.md. Mergeadas: #12653, #13300, #13305, #13308, #13311. Drafts 30-11: #13430 (5b, preview del blend mode), #13431 (modo strict + destino), #13433 (3d, unidad de pistas del grid). Siguiente: 3e frame grid, 3f versions, 4a stroke, 4b inspect, 5 resto de interactions, 6 fm/select, 8 limpieza.'
   items:
   - 'Task 0 hecha: #12377 con plan, cambios para QA y tabla de PRs.'
   - 'Piloto (Task 1) hecho y mergeado (2026-10-29): #12653, tipo de degradado del colorpicker.'
