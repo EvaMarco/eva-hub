@@ -19,6 +19,13 @@
 
 
 
+- title: 'Abrir issue: exportar una página con el MCP da una imagen vacía'
+  status: todo
+  links:
+  - 'https://claude.ai/artifact/N8JDtiwnr5WdNQWs5GFPu6'
+  note: 'Único bug real de los 6 del MCP (revisados 17-11). penpot.root mide 0.01×0.01, así que root.export() y export_shape "page" salen en blanco (el export wasm usa los límites del root). Repro y causa en ws1 tmp/mcp-modal-form-findings.md.'
+  added: 2026-11-30
+
 - title: 'Arreglar #13372 cuando salga la 2.20 (modo edición de path con el path borrado)'
   status: todo
   links:
@@ -115,7 +122,8 @@
   added: 2026-11-20
 
 - title: 'Empezar a revisar errores con la herramienta de error reports'
-  status: todo
+  status: done
+  done: 2026-11-30
   links:
   - 'https://debugging.penpot.dev/'
   note: 'MCP error-report-tool añadido el 20-11 (reiniciar sesión para usarlo). Pasos: bootstrap, analizar una clase de error, enlazar issue/PR, marcar como arreglado.'
@@ -131,8 +139,8 @@
   added: 2026-11-20
 
 - title: 'PR de seguimiento de #13210 (floscr): F1-F3 de los tests de tokens'
-  status: waiting
-  waiting: floscr
+  status: done
+  done: 2026-11-30
   links:
   - '#13210'
   - '#12945'
@@ -150,8 +158,8 @@
   added: 2026-11-20
 
 - title: 'Release blockers del botón Invite people desactivado (#13171, #13173)'
-  status: waiting
-  waiting: review
+  status: done
+  done: 2026-11-30
   links:
   - '#13193'
   - '#13171'
@@ -177,7 +185,8 @@
   added: 2026-11-18
 
 - title: 'Revisar PRs externas asignadas a niwinz'
-  status: doing
+  status: done
+  done: 2026-11-30
   note: '19-11: mergeadas #13157, #13158, #13057; #10170 re-aprobada tras commit nuevo (CI corriendo); #12921 aprobada tras merge de develop (CI corriendo); cambios pedidos #12166; cerradas #11185 (duplicado de #11624) y #12621 (sin issue). Todas asignadas a Eva, milestone 2.21.0, etiquetas community contribution + WG adoption.'
   items:
   - '#12198: grabar vídeo para diseño y confirmar icono (rama local tmp-test-12198)'
@@ -210,7 +219,8 @@
   added: 2026-11-17
 
 - title: '#10710: fuentes con apóstrofo en el nombre no se suben'
-  status: doing
+  status: done
+  done: 2026-11-30
   links:
   - '#10710'
   - '#13122'
@@ -218,7 +228,8 @@
   added: 2026-11-17
 
 - title: '#13037: el aviso de restaurar no da la fecha de un autoguardado'
-  status: doing
+  status: done
+  done: 2026-11-30
   links:
   - '#13037'
   - '#13120'
@@ -263,8 +274,8 @@
   added: 2026-11-16
 
 - title: '#12945: revisar la cobertura de tests de tokens y las PRs que vayan saliendo'
-  status: waiting
-  waiting: other
+  status: done
+  done: 2026-11-30
   links:
   - '#12945'
   - '#12795'
@@ -284,8 +295,8 @@
   added: 2026-11-13
 
 - title: '#10710: preguntar a niwinz por las fuentes con apóstrofe'
-  status: waiting
-  waiting: other
+  status: done
+  done: 2026-11-30
   links:
   - '#10710'
   note: 'Lunes 16. La whitelist es suya (seguridad, 67d9567971). Opciones: solo avisar en la UI antes de subir, o permitir apóstrofes y escapar el nombre en el CSS. Si seguimos: develop + 2.21.0.'
@@ -309,7 +320,8 @@
   done: 2026-11-13
 
 - title: 'Si sobra tiempo: revisar PRs grandes de otros equipos'
-  status: todo
+  status: done
+  done: 2026-11-30
   links:
   - '#12453'
   - '#12481'
@@ -373,7 +385,8 @@
   done: 2026-11-12
 
 - title: Revisar los 6 posibles bugs encontrados con el MCP y abrir issues
-  status: todo
+  status: done
+  done: 2026-11-30
   links:
   - https://claude.ai/artifact/N8JDtiwnr5WdNQWs5GFPu6
   note: Modal con formulario montado con el MCP en ws1 (librerías App y Foundations). Registro en ws1 tmp/mcp-modal-form-findings.md
