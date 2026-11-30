@@ -114,11 +114,12 @@
 
 - title: 'Revisar #12941 (loops throttle): informes perdidos si se recarga antes de 5 s'
   status: waiting
-  waiting: Alotor
+  waiting: other
   links:
   - '#12941'
+  - '#13428'
   - '#12580'
-  note: 'Revisado 23-11: el hueco es real. Ventana de pérdida ~7 s (5 s de observación + debounce de 2 s del buffer de auditoría, event.cljs:432; fetch sin keepalive ni sendBeacon, sin pagehide). Antes de la PR ya se perdía en ~2 s. Propuesta: dejarlo en la PR (opción 1), una línea en la descripción y un issue aparte para que los eventos de auditoría sobrevivan a recargar o cerrar (keepalive/sendBeacon + pagehide). Esperando a ver si Alotor lo ve al revisar.'
+  note: 'Hueco: un informe de loop tarda ~7 s en salir (5 s de observación + 2 s del buffer de auditoría) y se pierde si se recarga antes. Issue abierta #13428 (2.21.0, baja prioridad). Cuando #12941 esté en producción (2.20), mirar en la herramienta de errores si llegan sus informes.'
   added: 2026-11-20
 
 - title: 'Empezar a revisar errores con la herramienta de error reports'
