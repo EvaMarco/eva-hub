@@ -44,8 +44,8 @@
   added: 2026-11-26
 
 - title: '#13366: texto auto-width con Fill ignorado por wasm'
-  status: waiting
-  waiting: other
+  status: done
+  done: 2026-11-30
   links:
   - '#13366'
   - '#13172'
@@ -75,7 +75,7 @@
   links:
   - 'https://github.com/penpot/tokenscript-interpreter/pull/6'
   - '#13267'
-  note: 'Revisión sin publicar. Esperando a diseño: ¿usar el campo «Use a reference» para pegar CSS de degradado? Al terminar: quitar enable-tokenscript/enable-token-gradient de config.js y sacar ws1 de pr-13267.'
+  note: 'Revisión sin publicar. Diseño sigue trabajando en los degradados (30-11): ¿usar el campo «Use a reference» para pegar CSS de degradado? Al terminar: quitar enable-tokenscript/enable-token-gradient de config.js de ws1.'
   added: 2026-11-25
 
 - title: 'Mañana 25-11: revisar la PR de Pablo y ver si me asignan más'
@@ -401,7 +401,8 @@
   added: 2026-10-30
 
 - title: Seguir buscando bugs con el MCP (librerías y componentes) y probar otras técnicas
-  status: todo
+  status: done
+  done: 2026-11-30
   note: MCP de Penpot montado a mano en ws1 (ventana tmux mcp, enable-mcp, menú > MCP > Connect). Validador del backend desde el REPL tras cada paso
   added: 2026-10-30
 
@@ -414,8 +415,8 @@
   added: 2026-10-30
 
 - title: 'Sesión con Luis: preparar las skills para que coja PRs del DS'
-  status: waiting
-  waiting: other
+  status: done
+  done: 2026-11-30
   links:
   - '#12375'
   - '#12376'
@@ -465,7 +466,7 @@
   waiting: design
   links:
   - '#12377'
-  note: 'Blend mode: diseño acepta el hover callback en select* (2026-10-29), Task 5b sigue. Destino: propuesta de :strict en combobox* enviada al equipo del DS (2026-10-29), esperando respuesta; si no, apaño en interactions con :key.'
+  note: 'Preview del blend mode: acordado con diseño (29-10) un prop en select* para el hover de cada opción (:on-option-hover, Task 5b del plan), se puede hacer ya. Destino de interactions: falta un modo de combobox* que filtre al escribir pero solo acepte opciones de la lista (propuesta :strict, 29-10), sin respuesta.'
   added: 2026-10-27
 
 - title: 'Más adelante: componente DS de diálogo anclado (popover-dialog*)'
