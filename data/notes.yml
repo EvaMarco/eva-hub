@@ -10,7 +10,7 @@
   next: 'Cierra #10710: apóstrofos en el nombre de familia. F1 y F2 resueltos 26-11. Rebasada sobre develop 27-11 (sin merges; conflicto en runner.cljs resuelto): todo el CI en verde. Esperando la revisión de Luis.'
 
 12643:
-  next: 'Relates #12134. Rebasada sobre develop 30-11 (7 e2e OK, push hecho). Diseño respondió la selección múltiple 30-11; probado en ws1 (archivo de prueba con MCP): fallan broken+sana (salen Reset y Restore además de Detach), variantes mezcladas (no sale Mixed y se ven las propiedades) y main+copia (sale menú). Enviadas 3 dudas a diseño: ¿también menú de clic derecho?, ¿nombre en vez de Mixed con copias del mismo componente?, caso de copia anidada en main roto.'
+  next: 'Relates #12134. Reglas de selección múltiple hechas y pusheadas (2fecf1e01b): copias rotas en el menú y en el panel, 4 e2e nuevos. How to test y ficheros adjuntos 01-12. En draft hasta que diseño dé el OK al texto de la issue.'
   waiting: design
 
 12580:
@@ -250,3 +250,23 @@
 13433:
   next: 'Mía (DS selects #12377, Task 3d): unidad de las pistas del grid. Draft, develop 2.21.0. Falta adjuntar captura (diffs/gridunit/compare.png).'
   waiting: me
+
+13456:
+  next: 'Hotfix 2.20 (staging): ficheros que no abren con invalid file data por defs SVG con claves de más (svg raíz con id, Ebene_1). Migración 0037 -v2. Probado en ws1 con un export real (falla sin fix, abre con él) y con createShapeFromSvg. Lista para revisión 01-12.'
+  waiting: review
+
+13444:
+  next: 'Mía, cierra #13426 (historial: entradas bool y svg-raw). Staging, 2.20.0. Esperando revisión; al mergear, #13426 a Product review.'
+  waiting: review
+
+13450:
+  next: 'Mía, cierra #13370 (lista de tokens de color centrada en el aplicado, barra grid/lista fija). Develop, 2.21.0. Faltan capturas o vídeo en la PR. Al mergear, #13370 a Product review.'
+  waiting: me
+
+13306:
+  next: 'sneko (externo, develop): undo único de tema/set + propagación. Asignada a Eva 01-12 (OK de niwinz). Review del bot leída; F1 (sin tope, una fuente que no carga bloquea el undo) es el bloqueante. Pregunta al equipo: tope 5–10 s o tope + unir el ajuste tardío. Luego comentario en inglés. Falta aprobar CI y milestone 2.21.0.'
+  status: doing
+
+13377:
+  next: 'floscr (externo): renombrado de tokens. Revisada (F1 pin, F2 nombre con !) pero aparcada hasta que se mergee tokenscript-interpreter#8. Nada publicado.'
+  status: waiting

@@ -19,6 +19,33 @@
 
 
 
+- title: 'PR propia: propagación y undo de tokens encima de #13306'
+  status: waiting
+  waiting: review
+  links:
+  - '#12863'
+  - '#13083'
+  - '#13306'
+  note: 'Plan aprobado por niwinz 01-12. create/update/delete/bulk-delete de tokens por with-propagation, quitar la propagación aparte del formulario, tests en tokens_status_test, medir creación masiva por API. Cierra #12863 y #13083; renombres y remap quedan para #13377. Empieza cuando #13306 esté encaminada.'
+  added: 2026-12-01
+
+- title: '#13441 grid con 0fr congela el render (wasm)'
+  status: waiting
+  waiting: other
+  links:
+  - '#13441'
+  note: 'Solo render nuevo. Pasado al equipo de render con el parche ~/Downloads/13441-grid-zero-fr.patch (set_fr_value con 0fr, 2 tests). 2.21.0.'
+  added: 2026-12-01
+
+- title: 'Deploy 2.20 fallido 01-12: ficheros rotos por SVG'
+  status: done
+  done: 2026-12-01
+  links:
+  - '#13456'
+  - '#12006'
+  note: 'Rollback a las 16:12 UTC. Causa: schema cerrado de svg-defs (#12006) y la 0037 no quitaba las claves de la subida. Fix en #13456. Aparte: MCP #13458 (blocker), cola de jobs mixta y migración 0158 (ops).'
+  added: 2026-12-01
+
 - title: 'Abrir issue: exportar una página con el MCP da una imagen vacía'
   status: todo
   links:
