@@ -19,6 +19,25 @@
 
 
 
+- title: 'Crash al pulsar Esc dibujando un path (vista previa con punto nil)'
+  status: todo
+  note: 'Visto 02-12 probando #13372, no viene de ese cambio. "invalid arguments (on pointer constructor)" {:x nil :y nil} en path-preview*; probable causa: drag-handler (path/drawing.cljs:189) llama a preview-next-point con prev-handler nil. Código antiguo, también en staging. 03-12: reproducir; si sale, issue aparte.'
+  added: 2026-12-02
+
+- title: 'Certificado del devenv caducado (02-12)'
+  status: waiting
+  waiting: other
+  links:
+  - '#7872'
+  note: 'Caducó el 02-12 a las 08:25 UTC: fallan todos los wss (shadow «Reconnecting», notificaciones). Arreglo temporal en ws1 (cert nuevo + caddy reload --force). La PR del repo la hace infra; mi commit eva-renew-devenv-cert queda en local.'
+  added: 2026-12-02
+
+- title: 'Asignar revisores con github-fair-review'
+  status: done
+  done: 2026-12-02
+  note: 'Instalado en /home/eva/github-fair-review (config.json con token, sin commitear). Token aprobado por la org 02-12; node index.js (--test en seco). Solo asigna PRs con una etiqueta de tagLists.'
+  added: 2026-12-02
+
 - title: 'PR propia: propagación y undo de tokens encima de #13306'
   status: waiting
   waiting: review
@@ -53,12 +72,13 @@
   note: 'Único bug real de los 6 del MCP (revisados 17-11). penpot.root mide 0.01×0.01, así que root.export() y export_shape "page" salen en blanco (el export wasm usa los límites del root). Repro y causa en ws1 tmp/mcp-modal-form-findings.md.'
   added: 2026-11-30
 
-- title: 'Arreglar #13372 cuando salga la 2.20 (modo edición de path con el path borrado)'
-  status: todo
+- title: '#13372: salir del modo edición de path cuando un compañero borra el path'
+  status: doing
   links:
   - '#13372'
+  - '#13369'
   - '#13371'
-  note: 'Seguimiento de #13371. Salir del modo edición cuando el path editado desaparece (clear-edition-mode, como prune-removed-shapes). develop, 2.21.0.'
+  note: 'tdelatorre reabrió #13369 por el path fantasma (es #13372). Arreglo sin commit en eva-fix-stale-path-edit-13372 (develop): tras cada cambio remoto, si la forma en edición ya no está, clear-edition-mode. 2 tests, CI frontend en verde. 03-12: probar con dos pestañas, commit y PR (2.21.0); decidir si cerrar #13369 apuntando a #13372.'
   added: 2026-11-26
 
 - title: 'develop en rojo: repair_test falla desde el merge a0bbafaf12'

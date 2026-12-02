@@ -235,7 +235,7 @@
   waiting: review
 
 13425:
-  next: 'Reaplica #13236 (revertida en ad8c6c09b2); autor Alotor. develop, 2.21.0. Ojo: vuelve a activar token-values/v1 (feature de archivo, BD compartida con staging).'
+  next: 'Reaplica #13236 (Alotor). develop, 2.21.0. En draft: bloqueada por #13476 (compat en staging). Orden: mergear #13476 → staging a develop → marcar lista.'
   waiting: other
 
 13296:
@@ -260,8 +260,8 @@
   waiting: review
 
 13450:
-  next: 'Mía, cierra #13370 (lista de tokens de color centrada en el aplicado, barra grid/lista fija). Develop, 2.21.0. Faltan capturas o vídeo en la PR. Al mergear, #13370 a Product review.'
-  waiting: me
+  next: 'Mía, cierra #13370 (lista de tokens de color centrada en el aplicado, barra grid/lista fija). Develop, 2.21.0. CI en verde (02-12, se relanzó el check de milestone). Revisor: hirunatan (fair-review). Faltan capturas o vídeo. Al mergear, #13370 a Product review.'
+  waiting: review
 
 13306:
   next: 'sneko (externo, develop): undo único de tema/set + propagación. Asignada a Eva 01-12 (OK de niwinz). Review del bot leída; F1 (sin tope, una fuente que no carga bloquea el undo) es el bloqueante. Pregunta al equipo: tope 5–10 s o tope + unir el ajuste tardío. Luego comentario en inglés. Falta aprobar CI y milestone 2.21.0.'
@@ -270,3 +270,31 @@
 13377:
   next: 'floscr (externo): renombrado de tokens. Revisada (F1 pin, F2 nombre con !) pero aparcada hasta que se mergee tokenscript-interpreter#8. Nada publicado.'
   status: waiting
+
+13474:
+  next: 'Mía, cierra #13473: en pre falla aceptar una petición de acceso con soft-quotes (faltaba ::mtx/metrics en add-member-to-team). Staging, 2.20.0. Draft para que niwinz la mire antes; luego marcar lista.'
+  waiting: review
+
+13476:
+  next: 'Mía: staging acepta token-values/v1 y las claves :token-values / :tokens-resolved (compat con develop, BD compartida). Staging, IOP tokens + no issue required. Bloquea #13425. Revisor: niwinz. CI en verde.'
+  waiting: review
+
+13480:
+  next: 'Mía, cierra #13448: copiar en Inspect da el nombre del estilo o token de color, no el CSS. Develop, 2.21.0, WG adoption. Revisor: luisddm. Probado a mano con texto (fill/stroke no). 02-12: el título tenía el emoji 🐛 en vez de :bug: (falla Check Commit Message); corregido, hay que relanzar el check.'
+  waiting: review
+
+13483:
+  next: 'Mía, cierra #13472: el CSS de un degradado lineal pierde el ángulo y las posiciones. Develop, 2.21.0, WG adoption. Revisor: pabloalba (fair-review). CI en verde. Probado a mano OK.'
+  waiting: review
+
+13387:
+  next: 'niwinz, staging: límites de import. Cambios pedidos 02-12: F1 tests de backend en rojo (:max), F2 >500MB sigue con el mensaje genérico; F3 menor (guía). Esperando al autor.'
+  status: waiting
+
+13481:
+  next: 'pabloalba, staging 2.20.1: reparar páginas sin root. F1 (pestañas 2.20.0 viejas) comentado; Pablo lo descarta por raro. 2ª revisión 02-12: nada bloqueante (F3 línea en blanco, F1/F2 tests opcionales), sin publicar. 03-12: probar a mano en ws1 (importar rootless-page-test.penpot) y decidir si aprobar.'
+  status: doing
+
+13436:
+  status: done
+  next: 'niwinz: criterios de revisión + workflows OpenCode. Aprobada 02-12 tras hablar con él.'
