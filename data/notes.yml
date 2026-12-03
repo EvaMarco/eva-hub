@@ -284,8 +284,8 @@
   waiting: review
 
 13483:
-  next: 'Mía, cierra #13472 (ángulo del degradado lineal en el CSS). Develop, 2.21.0. F2–F4 de Pablo arreglados (735f19b5cc), respuesta publicada. Pendiente: resolver conflictos con develop y dejar visible el enlace a #13518 (radiales y bordes). Luego esperar a Pablo.'
-  waiting: me
+  next: 'Mía, cierra #13472 (ángulo del degradado lineal en el CSS). Develop, 2.21.0. F2–F4 de Pablo arreglados, conflicto con develop resuelto (03-12), seguimiento en #13518. Esperando a Pablo.'
+  waiting: review
 
 13387:
   next: 'niwinz, staging 2.20.0: límites de import. 2ª revisión 03-12: F1–F3 resueltos, aprobada. La mergea él (antes rebase: el CI no corrió). Al mergear, #13401 a Product review.'
