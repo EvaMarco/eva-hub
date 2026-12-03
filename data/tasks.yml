@@ -181,13 +181,12 @@
   added: 2026-11-20
 
 - title: 'Datos de #12941 en producción (2.20): informes de loops y sospechoso 1 de #12580'
-  status: waiting
-  waiting: other
+  status: todo
   links:
   - '#12580'
   - '#12941'
   - '#13428'
-  note: 'Cuando #12941 esté en producción: mirar si llegan sus informes y comprobar el sospechoso 1 de #12580 (text-modifiers-renderer, textos auto-height en flex). Hueco: un informe de loop tarda ~7 s en salir (5 s de observación + 2 s del buffer de auditoría) y se pierde si se recarga antes. Issue abierta #13428 (2.21.0, baja prioridad).'
+  note: '2.20 ya en producción (03-12): revisar el 04-12. Cuando #12941 esté en producción: mirar si llegan sus informes y comprobar el sospechoso 1 de #12580 (text-modifiers-renderer, textos auto-height en flex). Hueco: un informe de loop tarda ~7 s en salir (5 s de observación + 2 s del buffer de auditoría) y se pierde si se recarga antes. Issue abierta #13428 (2.21.0, baja prioridad).'
   added: 2026-11-20
 
 - title: 'Empezar a revisar errores con la herramienta de error reports'
