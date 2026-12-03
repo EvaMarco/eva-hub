@@ -409,7 +409,8 @@ def build():
     # the turn is mine again and the PR gets its card back.
     pending_changes = [r for r in gh.get("reviews", [])
                        if r.get("external") and r.get("verdict") == "CHANGES_REQUESTED"
-                       and r.get("turn") == "author"]
+                       and r.get("turn") == "author"
+                       and note_column(notes.get(r["number"])) != "hidden"]
     if pending_changes:
         columns["todo"].append(task_card({
             "title": f"Diario: ¿novedades en las PRs externas con cambios pedidos? ({len(pending_changes)})",
