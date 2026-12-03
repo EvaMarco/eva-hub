@@ -83,8 +83,10 @@
   added: 2026-12-01
 
 - title: 'Abrir issue: exportar una página con el MCP da una imagen vacía'
-  status: todo
+  status: done
+  done: 2026-12-03
   links:
+  - '#13520'
   - 'https://claude.ai/artifact/N8JDtiwnr5WdNQWs5GFPu6'
   note: 'Único bug real de los 6 del MCP (revisados 17-11). penpot.root mide 0.01×0.01, así que root.export() y export_shape "page" salen en blanco (el export wasm usa los límites del root). Repro y causa en ws1 tmp/mcp-modal-form-findings.md.'
   added: 2026-11-30
