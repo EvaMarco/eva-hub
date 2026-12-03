@@ -304,7 +304,7 @@ REVIEW_QUERY = """query($owner: String!, $name: String!, $after: String) {
     pullRequests(states: OPEN, first: 50, after: $after) {
       pageInfo { hasNextPage endCursor }
       nodes {
-        number title url isDraft updatedAt mergeable headRefOid
+        number title url isDraft updatedAt mergeable headRefOid authorAssociation
         author { login }
         assignees(first: 10) { nodes { login } }
         reviewRequests(first: 10) { nodes { requestedReviewer { ... on User { login } } } }
@@ -396,6 +396,8 @@ def review_prs():
                 "number": p["number"], "title": p["title"], "url": p["url"], "author": author,
                 "draft": p["isDraft"], "conflict": p["mergeable"] == "CONFLICTING",
                 "requested": user in requested, "updated": p["updatedAt"],
+                # Not a member of the org: a contributor, collaborator or first-timer.
+                "external": p.get("authorAssociation") not in ("MEMBER", "OWNER"),
                 "turn": review_turn(p, user, author),
                 "ci": CI_STATES.get((rollup or {}).get("state"), "none"),
                 **review_activity(p, user, author),

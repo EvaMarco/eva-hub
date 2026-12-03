@@ -403,7 +403,23 @@ def build():
     open_ideas = [i for i in gh["ideas"] if i["open"]]
     columns = {k: [] for k, _ in BOARD}
     # Within a column: PRs to review, issues, my PRs, tasks, then merged PRs.
+    now = dt.datetime.now(dt.timezone.utc)
+    # External PRs where I asked for changes and the author has not answered
+    # get no card each: one daily task lists them. When the author answers,
+    # the turn is mine again and the PR gets its card back.
+    pending_changes = [r for r in gh.get("reviews", [])
+                       if r.get("external") and r.get("verdict") == "CHANGES_REQUESTED"
+                       and r.get("turn") == "author"]
+    if pending_changes:
+        columns["todo"].append(task_card({
+            "title": f"Diario: ¿novedades en las PRs externas con cambios pedidos? ({len(pending_changes)})",
+            "note": f"Si el autor contesta, la PR vuelve al tablero. Sin respuesta en {CLOSE_DAYS} días: cerrar.",
+            "items": [f"#{r['number']} {r['author'] or '?'}: {days_since(r.get('changes_at'), now) or 0} d desde los cambios pedidos"
+                      for r in sorted(pending_changes, key=lambda r: r.get("changes_at") or "")],
+        }, repo))
     for r in gh.get("reviews", []):
+        if r in pending_changes:
+            continue
         # Waiting on the author goes to "Esperando" unless a note says otherwise.
         col = note_column(notes.get(r["number"]), "waiting" if r.get("turn") == "author" else "todo")
         if col != "hidden":
