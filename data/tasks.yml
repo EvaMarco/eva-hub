@@ -66,11 +66,11 @@
   added: 2026-12-01
 
 - title: '#13441 grid con 0fr congela el render (wasm)'
-  status: waiting
-  waiting: other
+  status: done
+  done: 2026-12-03
   links:
   - '#13441'
-  note: 'Solo render nuevo. Pasado al equipo de render con el parche ~/Downloads/13441-grid-zero-fr.patch (set_fr_value con 0fr, 2 tests). 2.21.0.'
+  note: 'Cerrada en el hub: la lleva el equipo de render. Solo render nuevo. Pasado al equipo de render con el parche ~/Downloads/13441-grid-zero-fr.patch (set_fr_value con 0fr, 2 tests). 2.21.0.'
   added: 2026-12-01
 
 - title: 'Deploy 2.20 fallido 01-12: ficheros rotos por SVG'
@@ -178,14 +178,15 @@
   note: 'PR #13237 abierta el 23-11 tras rebase (fe761bbb83). Commit en eva-13223-library-name-tooltip (develop, 2.21.0). Componente truncated-text* + tests. Pendiente decidir si tokens_source.cljs pasa a usarlo (mismo patrón con el fallo del observer).'
   added: 2026-11-20
 
-- title: 'Revisar #12941 (loops throttle): informes perdidos si se recarga antes de 5 s'
+- title: 'Datos de #12941 en producción (2.20): informes de loops y sospechoso 1 de #12580'
   status: waiting
   waiting: other
   links:
+  - '#12580'
   - '#12941'
   - '#13428'
   - '#12580'
-  note: 'Hueco: un informe de loop tarda ~7 s en salir (5 s de observación + 2 s del buffer de auditoría) y se pierde si se recarga antes. Issue abierta #13428 (2.21.0, baja prioridad). Cuando #12941 esté en producción (2.20), mirar en la herramienta de errores si llegan sus informes.'
+  note: 'Cuando #12941 esté en producción: mirar si llegan sus informes y comprobar el sospechoso 1 de #12580 (text-modifiers-renderer, textos auto-height en flex). Hueco: un informe de loop tarda ~7 s en salir (5 s de observación + 2 s del buffer de auditoría) y se pierde si se recarga antes. Issue abierta #13428 (2.21.0, baja prioridad). Cuando #12941 esté en producción (2.20), mirar en la herramienta de errores si llegan sus informes.'
   added: 2026-11-20
 
 - title: 'Empezar a revisar errores con la herramienta de error reports'
@@ -328,16 +329,6 @@
   note: 'PR #13115 (develop, 2.21.0, no issue required): 3 tests, 50 aserciones; sin el arreglo fallan 8. Esperando revisión. Mergeada el 17-11 (cierra #13070). El test solo comprueba la tecla (:command). Añadir nosotros: que :fn mueva en su dirección (stub de move-selected y permisos) y que :tooltip sea la flecha correcta, en los mapas del workspace y del editor de paths; y lo mismo para move-fast-*.'
   added: 2026-11-16
 
-- title: 'Bugs de propagación de tokens encontrados probando #12437'
-  status: waiting
-  waiting: other
-  links:
-  - '#13081'
-  - '#13082'
-  - '#13083'
-  note: 'Creadas el 16-11. #13081 y #13082 parecen carreras entre propagaciones de StyleDictionary; mensaje a Florian para que confirme que no pasan con tokenscript. Zip del archivo «PR 12437 - complex» adjuntado en las dos. Se quedan abiertas: volver a probarlas cuando tokenscript sustituya a StyleDictionary, que quita la asincronía. #13083 (plugins) va aparte.'
-  added: 2026-11-16
-
 - title: '#12945: revisar la cobertura de tests de tokens y las PRs que vayan saliendo'
   status: done
   done: 2026-11-30
@@ -404,14 +395,6 @@
   links:
   - '#12580'
   note: 13 de los 38 reportes de producción. Repro local anterior sin éxito.
-  added: *id001
-
-- title: '#12580: sospechoso 1, text-modifiers-renderer (renderer SVG, textos auto-height en flex)'
-  status: waiting
-  waiting: other
-  links:
-  - '#12580'
-  note: 'Espera a los datos de #12941 en producción.'
   added: *id001
 
 - title: 'Abrir issue: un texto creado en un board flex se queda en 40×12'
@@ -490,15 +473,6 @@
   - 'Usar la guía del proceso como base: https://gist.github.com/EvaMarco/ca87a70b62db4f53a32e55ffbbf7eda6'
   - 'Acordar cómo coge zonas: columna Owner en la tabla de cada grupo'
   added: 2026-10-29
-
-- title: Variante en minúsculas para el botón Reset del zoom
-  status: waiting
-  waiting: other
-  links:
-  - '#12454'
-  - '#12523'
-  note: Diseño ya la tiene avanzada (2026-10-29). Se implementa en button* cuando termine la migración de botones; luego follow-up en los dos menús de zoom.
-  added: 2026-10-27
 
 - title: 'Task 9 de botones/iconos: limpieza final'
   status: todo
