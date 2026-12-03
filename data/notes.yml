@@ -46,7 +46,7 @@
   next: 'Base staging, 2.20.0. CI en verde; etiqueta no issue required puesta el 20-11 (solo Relates to #12580) y comentario de relación en #12580. Falta la aprobación de niwinz. Cuando salga a producción, ver si los bucles siguen.'
 
 12847:
-  next: 'Pasa al equipo de performance (2026-11-13); ya no es nuestra'
+  next: 'Pasa al equipo de performance (2026-11-13); ya no es nuestra. 03-12: preguntado al equipo de render quién la lleva, para reasignarla y quitarme de asignada.'
   status: hidden
 
 11648:
