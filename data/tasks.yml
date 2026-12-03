@@ -19,17 +19,34 @@
 
 
 
-- title: 'Crash al pulsar Esc dibujando un path (vista previa con punto nil)'
+- title: 'Degradados radiales y bordes con degradado en el CSS (#13518)'
   status: todo
-  note: 'Visto 02-12 probando #13372, no viene de ese cambio. "invalid arguments (on pointer constructor)" {:x nil :y nil} en path-preview*; probable causa: drag-handler (path/drawing.cljs:189) llama a preview-next-point con prev-handler nil. Código antiguo, también en staging. 03-12: reproducir; si sale, issue aparte.'
+  links:
+  - '#13518'
+  - '#13483'
+  note: 'Seguimiento de #13483: el CSS radial ignora centro, tamaño y elipse (CSS no gira elipses); la pestaña de código da border con degradado inválido. Bug, 2.21.0, asignada, en Backlog.'
+  added: 2026-12-03
+
+- title: 'Degradados diagonales: diseño acepta el render nuevo'
+  status: done
+  done: 2026-12-03
+  links:
+  - '#13483'
+  note: 'En formas no cuadradas SVG estira el degradado y wasm mantiene el ángulo. Diseño OK con wasm; el CSS de Inspect lo sigue.'
+  added: 2026-12-03
+
+- title: 'Crash al pulsar Esc dibujando un path (vista previa con punto nil)'
+  status: done
+  done: 2026-12-03
+  note: '03-12: no se reproduce a mano. Visto 02-12 probando #13372, no viene de ese cambio. "invalid arguments (on pointer constructor)" {:x nil :y nil} en path-preview*; probable causa: drag-handler (path/drawing.cljs:189) llama a preview-next-point con prev-handler nil. Código antiguo, también en staging. 03-12: reproducir; si sale, issue aparte.'
   added: 2026-12-02
 
 - title: 'Certificado del devenv caducado (02-12)'
-  status: waiting
-  waiting: other
+  status: done
+  done: 2026-12-03
   links:
   - '#7872'
-  note: 'Caducó el 02-12 a las 08:25 UTC: fallan todos los wss (shadow «Reconnecting», notificaciones). Arreglo temporal en ws1 (cert nuevo + caddy reload --force). La PR del repo la hace infra; mi commit eva-renew-devenv-cert queda en local.'
+  note: 'Arreglado en el repo (d8704ccc0a, staging y develop, válido hasta 2036). Rama local borrada; certificado de confianza en Chrome.'
   added: 2026-12-02
 
 - title: 'Asignar revisores con github-fair-review'
@@ -73,12 +90,14 @@
   added: 2026-11-30
 
 - title: '#13372: salir del modo edición de path cuando un compañero borra el path'
-  status: doing
+  status: done
+  done: 2026-12-03
   links:
   - '#13372'
   - '#13369'
   - '#13371'
-  note: 'tdelatorre reabrió #13369 por el path fantasma (es #13372). Arreglo sin commit en eva-fix-stale-path-edit-13372 (develop): tras cada cambio remoto, si la forma en edición ya no está, clear-edition-mode. 2 tests, CI frontend en verde. 03-12: probar con dos pestañas, commit y PR (2.21.0); decidir si cerrar #13369 apuntando a #13372.'
+  - '#13500'
+  note: 'Probado a mano 03-12 con dos pestañas. PR #13500 a staging (2.20.0), cierra #13372 y #13369.'
   added: 2026-11-26
 
 - title: 'develop en rojo: repair_test falla desde el merge a0bbafaf12'
@@ -118,11 +137,11 @@
 
 - title: 'Revisar tokenscript-interpreter#6 (degradados)'
   status: waiting
-  waiting: design
+  waiting: other
   links:
   - 'https://github.com/penpot/tokenscript-interpreter/pull/6'
   - '#13267'
-  note: 'Revisión sin publicar. Diseño sigue trabajando en los degradados (30-11): ¿usar el campo «Use a reference» para pegar CSS de degradado? Al terminar: quitar enable-tokenscript/enable-token-gradient de config.js de ws1.'
+  note: '03-12: cambios pedidos a floscr (F1 paradas en CSS, F2 el escritor DTCG debe dar una lista de paradas; F3–F5 opcionales). La duda de diseño (pegar CSS en «Use a reference») es de la pantalla de #13267. Esperando al autor.'
   added: 2026-11-25
 
 - title: 'Mañana 25-11: revisar la PR de Pablo y ver si me asignan más'

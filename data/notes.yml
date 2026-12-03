@@ -199,7 +199,7 @@
   status: done
 
 13354:
-  next: 'Mía (#13341, formas con puntos planos), staging 2.20.0. 30-11: test del bot (F1, grid con filas planas) subido en d238381304; Luis avisado. Esperando su revisión.'
+  next: 'Mía (#13341, formas con puntos planos), staging 2.20.0. 03-12: Luis pidió detectar también puntos colineales; hecho con test (e20cd856e2), probado con el MCP, pusheado y contestado. Esperando a Luis.'
   waiting: review
 
 13236:
@@ -264,7 +264,7 @@
   waiting: review
 
 13306:
-  next: 'sneko (externo, develop): undo único de tema/set + propagación. Asignada a Eva 01-12 (OK de niwinz). Review del bot leída; F1 (sin tope, una fuente que no carga bloquea el undo) es el bloqueante. Pregunta al equipo: tope 5–10 s o tope + unir el ajuste tardío. Luego comentario en inglés. Falta aprobar CI y milestone 2.21.0.'
+  next: 'sneko (externo, develop 2.21.0): undo único de tema/set. 03-12: pedida la opción A+ (tope 5 s + unir el ajuste tardío); arreglada, 2ª revisión y prueba con el MCP OK, aprobada pidiendo rebase. Rebasada 03-12. Falta aprobar los workflows, CI en verde y mergear (nosotras).'
   status: doing
 
 13377:
@@ -284,17 +284,29 @@
   waiting: review
 
 13483:
-  next: 'Mía, cierra #13472: el CSS de un degradado lineal pierde el ángulo y las posiciones. Develop, 2.21.0, WG adoption. Revisor: pabloalba (fair-review). CI en verde. Probado a mano OK.'
+  next: 'Mía, cierra #13472 (ángulo del degradado lineal en el CSS). Develop, 2.21.0. 03-12: Pablo revisó (F1–F5); diseño acepta seguir el render nuevo (wasm); F2–F4 arreglados con tests (735f19b5cc), autorrevisión aprobada, respuesta publicada. Radiales y bordes en #13518. Esperando a Pablo.'
   waiting: review
 
 13387:
-  next: 'niwinz, staging: límites de import. Cambios pedidos 02-12: F1 tests de backend en rojo (:max), F2 >500MB sigue con el mensaje genérico; F3 menor (guía). Esperando al autor.'
-  status: waiting
+  next: 'niwinz, staging 2.20.0: límites de import. 2ª revisión 03-12: F1–F3 resueltos, aprobada. La mergea él (antes rebase: el CI no corrió). Al mergear, #13401 a Product review.'
+  status: done
 
 13481:
-  next: 'pabloalba, staging 2.20.1: reparar páginas sin root. F1 (pestañas 2.20.0 viejas) comentado; Pablo lo descarta por raro. 2ª revisión 02-12: nada bloqueante (F3 línea en blanco, F1/F2 tests opcionales), sin publicar. 03-12: probar a mano en ws1 (importar rootless-page-test.penpot) y decidir si aprobar.'
-  status: doing
+  next: 'pabloalba, staging: reparar páginas sin root. Probada a mano 03-12 (importar rootless-page-test.penpot) sin problemas y aprobada. La mergea él.'
+  status: done
 
 13436:
   status: done
   next: 'niwinz: criterios de revisión + workflows OpenCode. Aprobada 02-12 tras hablar con él.'
+
+13500:
+  next: 'Mía, cierra #13372 y #13369: salir del modo edición de path si un compañero borra el path. Staging, 2.20.0, WG adoption. Probada a mano 03-12 (Esc sin fallo). Esperando revisión; al mergear, #13372 y #13369 a Product review.'
+  waiting: review
+
+13494:
+  next: 'luisddm, develop: menús contextuales. Probada en local y aprobada 03-12 con F1 opcional. La mergea él.'
+  status: done
+
+13267:
+  next: 'floscr (externo): token de degradado. Probada a mano; revisión hecha sin publicar (F1 cambio de estructura del fichero, F2 tokenscript fijado a una PR sin mergear, F3 el import DTCG se salta el flag). Publicar cuando lleguen los cambios de Natacha (pantalla).'
+  status: waiting
