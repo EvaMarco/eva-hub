@@ -1,11 +1,107 @@
 [
  {
+  "number": 13494,
+  "title": ":bug: Keep workspace context menus inside the window",
+  "url": "https://github.com/penpot/penpot/pull/13494",
+  "first_review": "2026-12-03T11:50:15Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13306,
+  "title": ":bug: Undo a change of the active themes or sets with the values it propagated",
+  "url": "https://github.com/penpot/penpot/pull/13306",
+  "first_review": "2026-12-03T09:21:07Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13481,
+  "title": ":bug: Repair pages that lost their root shape",
+  "url": "https://github.com/penpot/penpot/pull/13481",
+  "first_review": "2026-12-02T12:52:32Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13387,
+  "title": ":bug: Explain binfile import limit errors",
+  "url": "https://github.com/penpot/penpot/pull/13387",
+  "first_review": "2026-12-02T08:52:29Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13436,
+  "title": ":sparkles: Review mixed-version compatibility",
+  "url": "https://github.com/penpot/penpot/pull/13436",
+  "first_review": "2026-12-02T08:33:05Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13381,
+  "title": ":bug: Show the Dimension token type in singular in the Tokens panel",
+  "url": "https://github.com/penpot/penpot/pull/13381",
+  "first_review": "2026-11-30T13:21:26Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13296,
+  "title": ":bug: Report and repair a live component whose main is missing",
+  "url": "https://github.com/penpot/penpot/pull/13296",
+  "first_review": "2026-11-30T09:15:38Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13351,
+  "title": ":bug: Keep uploaded SVGs out of variant boards",
+  "url": "https://github.com/penpot/penpot/pull/13351",
+  "first_review": "2026-11-26T11:15:59Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13290,
+  "title": ":bug: Keep variant mains and boards when repairing lost main flags",
+  "url": "https://github.com/penpot/penpot/pull/13290",
+  "first_review": "2026-11-25T12:15:50Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13236,
+  "title": ":sparkles: Add tokens lazy loading and performance improvements",
+  "url": "https://github.com/penpot/penpot/pull/13236",
+  "first_review": "2026-11-25T11:07:09Z",
+  "outcome": "approved",
+  "merged_by_me": true
+ },
+ {
+  "number": 12961,
+  "title": ":bug: Validate and repair variant properties as a set",
+  "url": "https://github.com/penpot/penpot/pull/12961",
+  "first_review": "2026-11-25T09:38:36Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13135,
+  "title": ":wrench: Require an explicit secret key and accept shared keys from files",
+  "url": "https://github.com/penpot/penpot/pull/13135",
+  "first_review": "2026-11-24T11:25:53Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
   "number": 13242,
   "title": ":wrench: Tighten the token helper tests after review",
   "url": "https://github.com/penpot/penpot/pull/13242",
   "first_review": "2026-11-23T15:23:10Z",
   "outcome": "approved",
-  "merged_by_me": false
+  "merged_by_me": true
  },
  {
   "number": 13169,
@@ -148,7 +244,7 @@
   "title": ":sparkles: Honor trusted alternate origins for backend links and OIDC",
   "url": "https://github.com/penpot/penpot/pull/11892",
   "first_review": "2026-11-18T13:04:50Z",
-  "outcome": "pending",
+  "outcome": "approved",
   "merged_by_me": false
  },
  {
@@ -156,8 +252,8 @@
   "title": ":bug: Close History menus with Escape before the panel",
   "url": "https://github.com/penpot/penpot/pull/13064",
   "first_review": "2026-11-17T12:01:02Z",
-  "outcome": "pending",
-  "merged_by_me": false
+  "outcome": "approved",
+  "merged_by_me": true
  },
  {
   "number": 13034,
