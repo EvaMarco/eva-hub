@@ -235,7 +235,7 @@
   waiting: review
 
 13425:
-  next: 'Reaplica #13236 (Alotor). develop, 2.21.0. En draft: bloqueada por #13476 (compat en staging). Orden: mergear #13476 → staging a develop → marcar lista.'
+  next: 'Reaplica #13236 (Alotor). develop, 2.21.0. Draft, bloqueada por #13476. 03-12: el equipo ha encontrado algún problema y la revisa. Esperando al equipo.'
   waiting: other
 
 13296:
@@ -276,7 +276,7 @@
   waiting: review
 
 13476:
-  next: 'Mía: staging acepta token-values/v1 y las claves :token-values / :tokens-resolved (compat con develop, BD compartida). Staging, IOP tokens + no issue required. Bloquea #13425. Revisor: niwinz. CI en verde.'
+  next: 'Mía: staging acepta token-values/v1 (compat con develop, BD compartida). Bloquea #13425. 03-12: el equipo ha encontrado algún problema y las revisa (#13476 y #13425). Esperando al equipo.'
   waiting: review
 
 13480:
