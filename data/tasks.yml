@@ -244,11 +244,9 @@
   added: 2026-11-19
 
 - title: 'Revisar PRs de compañeros sin asignar'
-  status: doing
-  note: 'Hechas: #11892 (aprobada 24-11), #13135 (cambios pedidos 24-11), #13147, #13087, #13069 (18-11); #12995 (19-11). #12675 mergeada. #13055 (hirunatan) y #11396 (pabloalba) ya tienen revisor.'
-  items:
-  - '#12479 (belen-albeza)'
-  - '#11410 (niwinz; develop con milestone 2.20.0)'
+  status: done
+  done: 2026-12-03
+  note: 'Cerrada: desde el 02-12 los revisores los asigna github-fair-review. Hechas: #11892, #13135, #13147, #13087, #13069, #12995. Quedaban #12479 (sin asignar) y #11410 (ya de pabloalba).'
   added: 2026-11-18
 
 - title: 'Revisar PRs externas asignadas a niwinz'
