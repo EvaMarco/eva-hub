@@ -310,3 +310,11 @@
 13267:
   next: 'floscr (externo): token de degradado. Probada a mano; revisión hecha sin publicar (F1 cambio de estructura del fichero, F2 tokenscript fijado a una PR sin mergear, F3 el import DTCG se salta el flag). Publicar cuando lleguen los cambios de Natacha (pantalla).'
   status: waiting
+
+13546:
+  next: 'Mía, cierra #13326: precisión del transform en formas aplastadas lejos del origen. Develop, 2.21.0, WG adoption. F1–F3 de la autorrevisión hechos y pusheados. Revisor lo asigna fair-review.'
+  waiting: review
+
+13550:
+  next: 'Mía, staging: test de que update-file rechaza borrar el root de la página (clase 670). Sin issue ni milestone, etiquetas no qa + team review. Esperando revisión.'
+  waiting: review

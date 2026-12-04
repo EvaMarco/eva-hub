@@ -19,6 +19,22 @@
 
 
 
+- title: 'Errores 2.20: clases 670 y 657'
+  status: done
+  done: 2026-12-04
+  links:
+  - '#13551'
+  - '#13550'
+  - '#13481'
+  - '#13507'
+  note: '670/671/669 (páginas sin root por plugins en RC4): cubiertas por #13481 y #13507 en RC6; test en #13550. 657 (60 reportes, 5 causas): C editor wasm guarda texto vacío inválido → #13551, pasada a render; E fichero ya dañado (paths y≈1e11); A escalado transitorio ×1e9, no reproducido (#13354 no lo cambia); B textos de plugin con NaN; D color hsla. Propuesta pendiente: guarda genérica en el frontend que no envíe geometría inválida (decisión de equipo).'
+  added: 2026-12-04
+
+- title: 'Migración: fill-color no hex (hsla) en textos'
+  status: todo
+  note: 'Para después de la 2.21. Un usuario con hsla(0,0%,75%,1) en el contenido de un texto (657 D): cada edición se rechaza. Migración que pase a hex los fill-color de content y position-data. Cambio de estructura de fichero: hablar con backend.'
+  added: 2026-12-04
+
 - title: 'Degradados radiales y bordes con degradado en el CSS (#13518)'
   status: todo
   links:
