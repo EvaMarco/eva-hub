@@ -10,7 +10,7 @@
   next: 'Cierra #10710: apóstrofos en el nombre de familia. F1 y F2 resueltos 26-11. Rebasada sobre develop 27-11 (sin merges; conflicto en runner.cljs resuelto): todo el CI en verde. Esperando la revisión de Luis.'
 
 12643:
-  next: 'Relates #12134. Reglas de selección múltiple hechas y pusheadas (2fecf1e01b): copias rotas en el menú y en el panel, 4 e2e nuevos. How to test y ficheros adjuntos 01-12. En draft hasta que diseño dé el OK al texto de la issue.'
+  next: 'Relates #12134. 09-12 rebasada sobre develop + milestone 2.21.0 en #12134 (CI rojo por eso y app-token). Asignada a pabloalba. Pendiente del OK de diseño al texto de la issue.'
   waiting: design
 
 12580:
@@ -22,8 +22,8 @@
   next: 'Se sigue en la PR #12643'
 
 10998:
-  next: 'wi-fa. 23-11 2ª revisión: E1-E3, issue (#13231) y rebase resueltos. Pedido F1 (test Playwright estable: esperas, comprobar el reorden, que falle en develop), F2 (comentario «dont», umbral 10 compartido), F3 (fixture minificado). CI aprobado. Esperando al autor.'
-  status: waiting
+  next: 'wi-fa. 09-12: F1–F3 resueltos; spec comprobado (falla 5/5 en develop, pasa 10/10 con la PR). Aprobar y mergear (squash) cuando CI: E2E salga verde.'
+  status: todo
 
 12377:
   status: hidden
@@ -95,7 +95,7 @@
   status: hidden
 
 12198:
-  next: 'WEBERRUSS-Studio (externo; ocultar interfaz del visor). Diseño da el OK (icono ojo) el 23-11. Request changes 23-11: rebase sobre develop (header ya en DS, #12523) + icon-button*. Esperando al autor.'
+  next: 'WEBERRUSS-Studio (externo). 09-12: rebase + icon-button* resueltos; probada a mano. Request changes: F1 Shift+H en Inspect cambia el estado, F2 el test nuevo falla (watch-events es async); F3 SCSS opcional. Esperando al autor.'
   status: waiting
 
 13237:
@@ -272,7 +272,7 @@
   status: waiting
 
 13474:
-  next: 'Mía, cierra #13473: en pre falla aceptar una petición de acceso con soft-quotes (faltaba ::mtx/metrics en add-member-to-team). Staging, 2.20.0. Draft para que niwinz la mire antes; luego marcar lista.'
+  next: 'Mía, cierra #13473 (soft-quotes al aceptar petición de acceso). 09-12: lista, asignada a niwinz; rebasada sobre staging (Validate PR por app-token). Esperando revisión.'
   waiting: review
 
 13476:
@@ -308,13 +308,29 @@
   status: done
 
 13267:
-  next: 'floscr (externo): token de degradado. Probada a mano; revisión hecha sin publicar (F1 cambio de estructura del fichero, F2 tokenscript fijado a una PR sin mergear, F3 el import DTCG se salta el flag). Publicar cuando lleguen los cambios de Natacha (pantalla).'
+  next: 'floscr (externo): token de degradado. 09-12: F2 resuelto (tokenscript v0.4.0); F1 cambio de estructura del fichero y F3 import con el flag apagado siguen. Se habla en el equipo: no entra en 2.21 (milestone quitado). Nada publicado.'
   status: waiting
 
 13546:
-  next: 'Mía, cierra #13326: precisión del transform en formas aplastadas lejos del origen. Develop, 2.21.0, WG adoption. F1–F3 de la autorrevisión hechos y pusheados. Revisor lo asigna fair-review.'
+  next: 'Mía, cierra #13326. 09-12 rebasada sobre develop (CI rojo por el test de auditoría ya arreglado en develop; conflicto de tests con #13354 resuelto). Asignada a luisddm. Esperando revisión.'
   waiting: review
 
 13550:
   next: 'Mía, staging: test de que update-file rechaza borrar el root de la página (clase 670). Sin issue ni milestone, etiquetas no qa + team review. Esperando revisión.'
   waiting: review
+
+13541:
+  next: 'Mía, cierra #13518 (CSS radial + bordes con degradado). 09-12: puntos 1–3 de Elena hechos (390ab8238d: ancho negativo, bordes redondeados/discontinuos a SVG); 4 (background-origin) queda para otra PR. Respondido; esperando su nueva revisión.'
+  waiting: review
+
+13630:
+  next: 'Mía, cierra #13336 (reabierta por QA): la copia movida de un bool cogía el path del grupo de la main. Staging, 2.20.0, WG adoption. Probada a mano; respuesta a Guillermo publicada. Esperando revisión.'
+  waiting: review
+
+13635:
+  next: 'pabloalba (staging, 2.20.0): enlaces del visor con §ion. Probada a mano + tests; APROBADA 09-12 con notas F1 (Closes #13632 → Relates) y F2 opcional. Pablo mergea; luego #13632 a Product review.'
+  status: done
+
+13501:
+  next: 'niwinz (staging, 2.20.0): quitar reflexión del backend. Sin hallazgos; reflexión comprobada y tests locales OK. APROBADA 09-12. niwinz mergea; luego #13498 a Product review.'
+  status: done

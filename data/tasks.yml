@@ -36,11 +36,11 @@
   added: 2026-12-04
 
 - title: 'Degradados radiales y bordes con degradado en el CSS (#13518)'
-  status: todo
+  status: doing
   links:
   - '#13518'
   - '#13483'
-  note: 'Seguimiento de #13483: el CSS radial ignora centro, tamaño y elipse (CSS no gira elipses); la pestaña de código da border con degradado inválido. Bug, 2.21.0, asignada, en Backlog.'
+  note: 'PR #13541 abierta 04-12; revisión de Elena 1–3 hecha el 09-12 (390ab8238d), 4 queda para otra PR. Se sigue en la PR.'
   added: 2026-12-03
 
 - title: 'Degradados diagonales: diseño acepta el render nuevo'
