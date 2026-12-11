@@ -9,10 +9,6 @@
   status: done
   next: 'Cierra #10710: apóstrofos en el nombre de familia. F1 y F2 resueltos 26-11. Rebasada sobre develop 27-11 (sin merges; conflicto en runner.cljs resuelto): todo el CI en verde. Esperando la revisión de Luis.'
 
-12643:
-  next: 'Relates #12134. 09-12 rebasada sobre develop + milestone 2.21.0 en #12134 (CI rojo por eso y app-token). Asignada a pabloalba. Pendiente del OK de diseño al texto de la issue.'
-  waiting: design
-
 12580:
   status: hidden
   next: 'Se sigue en la tarea de #12580'
@@ -33,14 +29,6 @@
   next: 'diip3sh. Cambios pedidos 12-11 (rebase de los .po, test de on-copied, bloquear doble clic) + 19-11 abrir issue y enlazarla (CI la exige). Milestone 2.21.0. Cuando se mergee, pedir a kirintea que #12848 haga rebase y use copy-text.'
   status: waiting
 
-12999:
-  next: 'Revisada y probada 2026-11-12: mínimo 76 en una constante (título 44 + fila 32) y un test.'
-  status: waiting
-
-12836:
-  next: '2026-11-11: el submenú se sale por la derecha (delta-x fijo en 250), formato del commit, capturas. El issue #12320 espera a diseño.'
-  status: waiting
-
 12941:
   status: done
   next: 'Base staging, 2.20.0. CI en verde; etiqueta no issue required puesta el 20-11 (solo Relates to #12580) y comentario de relación en #12580. Falta la aprobación de niwinz. Cuando salga a producción, ver si los bucles siguen.'
@@ -56,10 +44,6 @@
 13064:
   status: done
   next: 'History y Escape (Pranav, externo, develop, 2.21.0). 2ª revisión 27-11: M1, M2 y S1–S3 resueltos (F1 opcional: selector "button" suelto). M1 probado en local, pasos 1–7 OK. Aprobada 27-11 y rebasada; falta aprobar el CI del nuevo head (Approve and run workflows) y mergear con squash en verde. Luego #12500 a Product review.'
-
-12993:
-  next: 'Cambios pedidos 2026-11-12: sin width/height todos los cursores del canvas desaparecen (probado en Ubuntu con varios tamaños de cursor); no sigue el tamaño del sistema. Asignada a Eva y niwinz'
-  status: waiting
 
 13138:
   next: 'Mía (#12474, foco en página nueva). Aprobada por luisddm y mergeada 26-11; #12474 en Product review.'
@@ -235,18 +219,22 @@
   waiting: review
 
 13425:
-  next: 'Reaplica #13236 (Alotor). develop, 2.21.0. Draft, bloqueada por #13476. 03-12: el equipo ha encontrado algún problema y la revisa. Esperando al equipo.'
-  waiting: other
+  status: waiting
+  next: 'Código de Alotor. 11-12: revisión conjunta con #13476 en 4 áreas, comentario publicado. Bloqueantes: B1 seguridad (tokens source sin permisos, avisado a Alotor), nombres con !, sin CI (draft). Medios: F6 C1 C2 W2 W3 B2-B4. Esperando a Alotor.'
+  waiting: review
 
 13296:
   status: done
   next: 'pabloalba (reparar componente vivo sin main), staging 2.20.0. Aprobada 30-11 con F1 opcional; probada en local y comentario con la duda de la resincronización del cliente. La mergea él.'
+
 13430:
   next: 'Mía (DS selects #12377, Task 5b): select* con on-option-hover + blend mode con preview. Draft, develop 2.21.0. Probada en local 30-11. Falta adjuntar captura (scratchpad diffs/blend/compare.png).'
   waiting: me
+
 13431:
   next: 'Mía (DS selects #12377): modo strict en combobox* + destino de interacciones. Draft, develop 2.21.0. Diseño aprobó el modo strict 30-11. Falta adjuntar captura (diffs/dest/compare.png).'
   waiting: me
+
 13433:
   next: 'Mía (DS selects #12377, Task 3d): unidad de las pistas del grid. Draft, develop 2.21.0. Falta adjuntar captura (diffs/gridunit/compare.png).'
   waiting: me
@@ -276,7 +264,8 @@
   waiting: review
 
 13476:
-  next: 'Mía: staging acepta token-values/v1 (compat con develop, BD compartida). Bloquea #13425. 03-12: el equipo ha encontrado algún problema y las revisa (#13476 y #13425). Esperando al equipo.'
+  status: waiting
+  next: 'Compañera de #13425 en staging. 11-12: contrato OK, CI verde; comentario con F2 (valores huérfanos al quitar token) y F5 (layout no marca hijos). Mergear antes que #13425.'
   waiting: review
 
 13480:
@@ -334,3 +323,39 @@
 13501:
   next: 'niwinz (staging, 2.20.0): quitar reflexión del backend. Sin hallazgos; reflexión comprobada y tests locales OK. APROBADA 09-12. niwinz mergea; luego #13498 a Product review.'
   status: done
+
+13712:
+  next: 'Cierra #13709 (clase 805). 11-12: Alotor vio que soltar en el sidebar no movía nada: el sidebar leía la selección de :dashboard-local desde el refactor b17d7c0289. Arreglado en 977cc32693 (probado a mano), respondido y body actualizado. Esperando nueva revisión de Alotor.'
+  waiting: review
+
+13707:
+  next: 'Clase 800 (staging, 2.20.1). Esperando revisión.'
+  waiting: review
+
+13716:
+  next: 'Cierra #13715 (serie uuid-assert, migración 0033-v3 + guarda de ciclos). CI verde. Esperando revisión.'
+  waiting: review
+
+13674:
+  status: done
+  next: 'floscr. Aprobada y mergeada 11-12.'
+
+13676:
+  status: waiting
+  next: 'floscr, % en tokens de dimensión (Cierra #13538). 11-12: el equipo acepta el cambio en las cuentas con % como breaking change → aprobada; label breaking change + comentario en #9337. Mergear (squash) cuando floscr haga rebase tras #13674.'
+
+13677:
+  status: waiting
+  next: 'floscr, campos de tipografía/sombra con tokenscript. 11-12: cambios pedidos (F1: división por cero vacía el campo sin error; probado a mano). Esperando al autor.'
+
+13717:
+  status: waiting
+  next: 'elenatorro, crash render-wasm con stub sin id (Cierra #13529). 11-12: cambios pedidos (F1: la raíz rota se descarta y la página no se dibuja; probado a mano, make-root-shape lo arregla). Esperando a Elena.'
+
+13684:
+  status: todo
+  next: 'floscr, pesos de fuente que son nombres de color. Última del lote; revisar el lunes.'
+
+13703:
+  status: todo
+  next: 'pabloalba, saves rechazados tras editar dentro de un main y tras rollback (~1.3k líneas). Revisar después de #13684.'

@@ -19,6 +19,24 @@
 
 
 
+- title: 'Arreglar #12992: el panel de páginas oculta todas al redimensionarlo al mínimo'
+  status: todo
+  links:
+  - '#12992'
+  - '#12999'
+  note: 'PR externa #12999 cerrada por inactividad el 11-12. Si nadie la retoma en unos días: altura mínima en use-resize-hook :sitemap (sidebar.cljs) para que se vean título + una fila (develop, 2.21.0).'
+  added: 2026-12-11
+
+- title: 'Cerrar PRs externas inactivas (#12836 #12999 #12993)'
+  status: done
+  done: 2026-12-11
+  links:
+  - '#12836'
+  - '#12999'
+  - '#12993'
+  note: 'Cerradas con el mensaje de inactividad. Issues detrás: #12992 (nuestra), #12320 (falta diseño), #10040 (preguntar antes).'
+  added: 2026-12-10
+
 - title: 'Errores 2.20: clases 670 y 657'
   status: done
   done: 2026-12-04
