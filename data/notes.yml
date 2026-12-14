@@ -385,17 +385,17 @@
   next: 'floscr, % en tokens de dimensión (Cierra #13538). 11-12: el equipo acepta el cambio en las cuentas con % como breaking change → aprobada; label breaking change + comentario en #9337. Mergear (squash) cuando floscr haga rebase tras #13674.'
 
 13677:
-  status: waiting
-  next: 'floscr, campos de tipografía/sombra con tokenscript. 11-12: cambios pedidos (F1: división por cero vacía el campo sin error; probado a mano). Esperando al autor.'
+  status: done
+  next: 'floscr, campos de tipografía/sombra con tokenscript. 14-12: F1 resuelto (también en color_input), aprobada con nota opcional (commit de tokenscript v0.5.0 sobra) y fusionada (squash). #13683 a Product review.'
 
 13717:
-  status: waiting
-  next: 'elenatorro, crash render-wasm con stub sin id (Cierra #13529). 11-12: cambios pedidos (F1: la raíz rota se descarta y la página no se dibuja; probado a mano, make-root-shape lo arregla). Esperando a Elena.'
+  status: done
+  next: 'elenatorro, crash render-wasm con stub sin id (Cierra #13529). 14-12: F1 y F2 resueltos (get-render-shape reconstruye la raíz con make-root-shape), aprobada. La fusiona Elena.'
 
 13684:
   status: todo
   next: 'floscr, pesos de fuente que son nombres de color. Última del lote; revisar el lunes.'
 
 13703:
-  status: todo
-  next: 'pabloalba, saves rechazados tras editar dentro de un main y tras rollback (~1.3k líneas). Revisar después de #13684.'
+  status: done
+  next: 'pabloalba, saves rechazados tras editar dentro de un main y tras rollback. 14-12: aprobada con F6 opcional (un arrastre dentro de un main sin cambio de padre sincroniza todas las copias y tira el resultado). La fusiona él.'
