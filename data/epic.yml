@@ -14,5 +14,9 @@
   updated: 2026-11-24
 12377:
   estimate: 17
-  note: "16 PRs en la tabla (5 mergeadas, 11 en draft) + la limpieza final (T8). Todas las áreas del plan tienen PR"
+  note: "16 PRs en la tabla (5 mergeadas, 11 en revisión) + la limpieza final (T8). Todas las áreas del plan tienen PR"
+  updated: 2026-12-14
+12378:
+  estimate: 14
+  note: "Plan 14-12: 13 PRs de zonas (piloto board, inspect, assets, tokens, medidas, tipografía, grid cell, layout item, componente, interacciones, flex, grid, booleanas) + la limpieza final. 4 en draft"
   updated: 2026-12-14

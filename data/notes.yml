@@ -399,3 +399,19 @@
 13703:
   status: done
   next: 'pabloalba, saves rechazados tras editar dentro de un main y tras rollback. 14-12: aprobada con F6 opcional (un arrastre dentro de un main sin cambio de padre sincroniza todas las copias y tira el resultado). La fusiona él.'
+
+13771:
+  next: 'Mía (DS radios #12378, piloto Task 1): orientación del board con la herramienta board. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/frame/compare.png). La de medidas (2e) espera a que se fusione.'
+  waiting: me
+
+13773:
+  next: 'Mía (DS radios #12378, Task 2b): botones HTML/SVG del código en Inspect. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/inspect-code/compare.png).'
+  waiting: me
+
+13774:
+  next: 'Mía (DS radios #12378, Task 2c): vista lista/cuadrícula de componentes en Assets. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/assets-view/compare.png).'
+  waiting: me
+
+13775:
+  next: 'Mía (DS radios #12378, Task 2d): formularios de tokens de sombra y tipografía (individual/referencia). Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/token-forms/compare.png). Choca con #13687 (floscr): rebase.'
+  waiting: me
