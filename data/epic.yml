@@ -13,6 +13,6 @@
   note: "71 PRs en la tabla (67 mergeadas, 4 en draft) + 2: Reset del zoom en minúsculas y limpieza final. Las áreas del plan ya están todas"
   updated: 2026-11-24
 12377:
-  estimate: 19
-  note: "Una PR por tarea del plan: piloto, colorpicker, 6 menús (T3), 2 con flag (T4), interacciones, blend mode, fm/select, 5 en espera (T7), limpieza"
-  updated: 2026-10-28
+  estimate: 17
+  note: "16 PRs en la tabla (5 mergeadas, 11 en draft) + la limpieza final (T8). Todas las áreas del plan tienen PR"
+  updated: 2026-12-14
