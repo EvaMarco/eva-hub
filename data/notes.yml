@@ -228,56 +228,56 @@
   next: 'pabloalba (reparar componente vivo sin main), staging 2.20.0. Aprobada 30-11 con F1 opcional; probada en local y comentario con la duda de la resincronización del cliente. La mergea él.'
 
 13430:
-  next: 'Mía (DS selects #12377, Task 5b): select* con on-option-hover + blend mode con preview. Draft, develop 2.21.0. Probada en local 30-11. Falta adjuntar captura (scratchpad diffs/blend/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 5b): select* con on-option-hover + blend mode con preview. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex. Probada en local 30-11.'
+  waiting: review
 
 13431:
-  next: 'Mía (DS selects #12377): modo strict en combobox* + destino de interacciones. Draft, develop 2.21.0. Diseño aprobó el modo strict 30-11. Falta adjuntar captura (diffs/dest/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377): modo strict en combobox* + destino de interacciones. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex. Diseño aprobó el modo strict 30-11.'
+  waiting: review
 
 13433:
-  next: 'Mía (DS selects #12377, Task 3d): unidad de las pistas del grid. Draft, develop 2.21.0. Falta adjuntar captura (diffs/gridunit/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 3d): unidad de las pistas del grid. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13753:
-  next: 'Mía (DS selects #12377, Task 3e): tipo y orientación de la cuadrícula de board (con portal). Draft, develop 2.21.0. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/frame-grid/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 3e): tipo y orientación de la cuadrícula de board (con portal). Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13754:
-  next: 'Mía (DS selects #12377, Task 3f): filtro de autor del historial de versiones; añade on-open-change a select* para que Escape siga cerrando el panel. Draft, develop 2.21.0. Conflicto en select.cljs/mdx con #13430 para la que se mergee después. Falta adjuntar captura.'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 3f): filtro de autor del historial de versiones; añade on-open-change a select* para que Escape siga cerrando el panel. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex. Conflicto en select.cljs/mdx con #13430 para la que se mergee después.'
+  waiting: review
 
 13755:
-  next: 'Mía (DS selects #12377, Task 4a): alineación y estilo del trazo en la rama sin numeric inputs (inalcanzable, sin cambio visible). Draft, develop 2.21.0. Pendiente: PR :fire: opcional para borrar la opción «--» muerta.'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 4a): alineación y estilo del trazo en la rama sin numeric inputs (inalcanzable, sin cambio visible). Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex. Pendiente: PR :fire: opcional para borrar la opción «--» muerta.'
+  waiting: review
 
 13756:
-  next: 'Mía (DS selects #12377, Task 4b): formato de color de Inspect con inspect-styles apagado (ghost + portal). Draft, develop 2.21.0. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/inspect/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 4b): formato de color de Inspect con inspect-styles apagado (ghost + portal). Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13758:
-  next: 'Mía (DS selects #12377, Task 5): selects del menú de interacciones (menos el destino, que va en #13431); los iconos de easing ya se ven. Draft, develop 2.21.0. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/interactions/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 5): selects del menú de interacciones (menos el destino, que va en #13431); los iconos de easing ya se ven. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13759:
-  next: 'Mía (DS): Prerrequisito de #13760: el overlay de los modales de dejar equipo/organización vuelve al z-index de modal (estaba en notifications y tapaba el portal de select*). Draft, develop 2.21.0. Mergear antes que #13760.'
-  waiting: me
+  next: 'Mía (DS): Prerrequisito de #13760: el overlay de los modales de dejar equipo/organización vuelve al z-index de modal (estaba en notifications y tapaba el portal de select*). Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex. Mergear antes que #13760.'
+  waiting: review
 
 13760:
-  next: 'Mía (DS selects #12377, Task 6): fm/select con select* + portal (8 selects: modales de miembros, webhook, feedback, ajustes, onboarding). Feedback estrena placeholder «Select a type» (en/es). Depende de #13759. Draft, develop 2.21.0. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/forms/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 6): fm/select con select* + portal (8 selects: modales de miembros, webhook, feedback, ajustes, onboarding). Feedback estrena placeholder «Select a type» (en/es). Depende de #13759. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13761:
-  next: 'Mía (DS selects #12377, Task 7): select de librería del panel de swap de componentes. Draft, develop 2.21.0. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/swap/compare.png).'
+  next: 'Mía (DS selects #12377, Task 7): select de librería del panel de swap de componentes. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/swap/compare.png).'
   waiting: me
 
 13762:
-  next: 'Mía (DS selects #12377, Task 7): formato y escala de exportación en Design e Inspect. select* con portal ahora respeta --dropdown-width (listas de Design a 80px); en Inspect la escala es tan ancha como el formato. Draft, develop 2.21.0. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/exports/compare.png).'
-  waiting: me
+  next: 'Mía (DS selects #12377, Task 7): formato y escala de exportación en Design e Inspect. select* con portal ahora respeta --dropdown-width (listas de Design a 80px); en Inspect la escala es tan ancha como el formato. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13769:
-  next: 'Mía (DS): La skill migrate-ds-area abre las PRs con la label DS en vez de WG adoption. Draft, develop 2.21.0.'
-  waiting: me
+  next: 'Mía (DS): La skill migrate-ds-area abre las PRs con la label DS en vez de WG adoption. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm y superalex.'
+  waiting: review
 
 13456:
   next: 'Hotfix 2.20 (staging): ficheros que no abren con invalid file data por defs SVG con claves de más (svg raíz con id, Ebene_1). Migración 0037 -v2. Probado en ws1 con un export real (falla sin fix, abre con él) y con createShapeFromSvg. Lista para revisión 01-12.'
