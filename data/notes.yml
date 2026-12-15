@@ -232,7 +232,7 @@
   waiting: review
 
 13431:
-  next: 'Mía (DS selects #12377): modo strict en combobox* + destino de interacciones. Lista para revisión 14-12 (develop 2.21.0), asignada a superalex. Diseño aprobó el modo strict 30-11.'
+  next: 'Mía (DS selects #12377): modo strict en combobox* + destino de interacciones. 15-12: arreglos del bot (88182a5802: Enter sin opción solo cierra, reset al cerrar, 2 pasos nuevos en la story Strict), respondidos. En revisión, asignada a superalex.'
   waiting: review
 
 13433:
@@ -248,15 +248,15 @@
   waiting: review
 
 13755:
-  next: 'Mía (DS selects #12377, Task 4a): alineación y estilo del trazo en la rama sin numeric inputs (inalcanzable, sin cambio visible). Lista para revisión 14-12 (develop 2.21.0), asignada a belen-albeza. Pendiente: PR :fire: opcional para borrar la opción «--» muerta.'
-  waiting: review
+  next: 'Mía (DS selects #12377, Task 4a). CERRADA 15-12: migraba la rama sin numeric inputs, que #13794 borra entera.'
+  status: done
 
 13756:
   next: 'Mía (DS selects #12377, Task 4b): formato de color de Inspect con inspect-styles apagado (ghost + portal). Lista para revisión 14-12 (develop 2.21.0), asignada a belen-albeza.'
   waiting: review
 
 13758:
-  next: 'Mía (DS selects #12377, Task 5): selects del menú de interacciones (menos el destino, que va en #13431); los iconos de easing ya se ven. Lista para revisión 14-12 (develop 2.21.0), asignada a superalex.'
+  next: 'Mía (DS selects #12377, Task 5): selects del menú de interacciones. 15-12: arreglos del bot (f601882a62: portal en los 6 selects + posición del overlay por defecto, test de la lista de easing en 720px), respondidos. En revisión, asignada a superalex.'
   waiting: review
 
 13759:
@@ -369,11 +369,11 @@
   waiting: review
 
 13707:
-  next: 'Clase 800 (staging, 2.20.1). Esperando revisión.'
-  waiting: review
+  next: 'Clase 800 (staging, 2.20.1). CERRADA 15-12: duplicada de #13626 (niwinz); #13706 cerrada también.'
+  status: done
 
 13716:
-  next: 'Cierra #13715 (serie uuid-assert, migración 0033-v3 + guarda de ciclos). CI verde. Esperando revisión.'
+  next: 'Cierra #13715 (serie uuid-assert, migración 0033-v3 + guarda de ciclos). 15-12: F1 y F2 del bot arreglados (0d1398b911, raíz stub reparada con make-root-shape + ids ya revisados en validate), respondidos y pusheados. Esperando CI y revisión.'
   waiting: review
 
 13674:
@@ -415,3 +415,31 @@
 13775:
   next: 'Mía (DS radios #12378, Task 2d): formularios de tokens de sombra y tipografía (individual/referencia). Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/token-forms/compare.png). Choca con #13687 (floscr): rebase.'
   waiting: me
+
+13784:
+  next: 'Mía (DS radios #12378, Task 3: transformación de texto de la tipografía). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/typography/compare.png).'
+  waiting: me
+
+13785:
+  next: 'Mía (DS radios #12378, Task 4: modo de celda auto/manual/área y align self del grid cell). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/grid-cell/compare.png).'
+  waiting: me
+
+13786:
+  next: 'Mía (DS radios #12378, Task 5: posición, sizing y align self del layout element + :icon-class en radio-buttons*). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/layout-item/compare.png).'
+  waiting: me
+
+13788:
+  next: 'Mía (DS radios #12378, Task 2e: orientación del board en medidas, encima de #13771). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/measures/compare.png).'
+  waiting: me
+
+13791:
+  next: 'Mía (DS numeric inputs #12379, Task 5): offset/blur/spread de la sombra + etiquetas largas del numeric-input* con «…» y tooltip. Draft 15-12 (develop 2.21.0). Falta adjuntar compare.png y german.png (/tmp/claude-1000/s/593262344404/scratchpad/diffs/shadow/).'
+  waiting: me
+
+13793:
+  next: 'Mía (DS numeric inputs #12379, Task 6): modal de nudge. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/nudge/compare.png).'
+  waiting: me
+
+13794:
+  next: 'Mía (DS numeric inputs #12379, Task 1): borra la rama inalcanzable sin numeric inputs en radio y trazo (sin cambio visible, sustituye a #13755). Draft 15-12 (develop 2.21.0).'
+  waiting: review

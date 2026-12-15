@@ -18,5 +18,9 @@
   updated: 2026-12-14
 12378:
   estimate: 14
-  note: "Plan 14-12: 13 PRs de zonas (piloto board, inspect, assets, tokens, medidas, tipografía, grid cell, layout item, componente, interacciones, flex, grid, booleanas) + la limpieza final. 4 en draft"
-  updated: 2026-12-14
+  note: "Plan 14-12: 13 PRs de zonas (piloto board, inspect, assets, tokens, medidas, tipografía, grid cell, layout item, componente, interacciones, flex, grid, booleanas) + la limpieza final. 8 en draft; componente/interacciones/flex/grid esperan a selects, booleanas a diseño"
+  updated: 2026-12-15
+12379:
+  estimate: 11
+  note: "Plan 15-12: 10 PRs (fallback radio+trazo, capa+medidas, layout item, layout container, sombra, nudge, tipografía, grid cell, opacidad+gradientes, editable_select) + la limpieza final. 3 en draft"
+  updated: 2026-12-15
