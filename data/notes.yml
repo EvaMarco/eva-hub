@@ -402,56 +402,61 @@
 
 13771:
   next: 'Mía (DS radios #12378, piloto Task 1): orientación del board con la herramienta board. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/frame/compare.png). La de medidas (2e) espera a que se fusione.'
-  waiting: me
+  waiting: review
 
 13773:
   next: 'Mía (DS radios #12378, Task 2b): botones HTML/SVG del código en Inspect. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/inspect-code/compare.png).'
-  waiting: me
+  waiting: review
 
 13774:
   next: 'Mía (DS radios #12378, Task 2c): vista lista/cuadrícula de componentes en Assets. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/assets-view/compare.png).'
-  waiting: me
+  waiting: review
 
 13775:
   next: 'Mía (DS radios #12378, Task 2d): formularios de tokens de sombra y tipografía (individual/referencia). Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/token-forms/compare.png). Choca con #13687 (floscr): rebase.'
-  waiting: me
+  waiting: review
 
 13784:
-  next: 'Mía (DS radios #12378, Task 3: transformación de texto de la tipografía). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/typography/compare.png).'
-  waiting: me
+  next: 'Mía (DS radios #12378, Task 3: transformación de texto de la tipografía). En revisión 15-12 (Luis, develop 2.21.0).'
+  waiting: review
 
 13785:
-  next: 'Mía (DS radios #12378, Task 4: modo de celda auto/manual/área y align self del grid cell). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/grid-cell/compare.png).'
-  waiting: me
+  next: 'Mía (DS radios #12378, Task 4: modo de celda auto/manual/área y align self del grid cell). En revisión 15-12 (Luis, develop 2.21.0).'
+  waiting: review
 
 13786:
-  next: 'Mía (DS radios #12378, Task 5: posición, sizing y align self del layout element + :icon-class en radio-buttons*). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/layout-item/compare.png).'
-  waiting: me
+  next: 'Mía (DS radios #12378, Task 5: posición, sizing y align self del layout element + :icon-class en radio-buttons*). En revisión 15-12 (Luis, develop 2.21.0).'
+  waiting: review
 
 13788:
-  next: 'Mía (DS radios #12378, Task 2e: orientación del board en medidas, encima de #13771). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/measures/compare.png).'
-  waiting: me
+  next: 'Mía (DS radios #12378, Task 2e: orientación del board en medidas, encima de #13771). En revisión 15-12 (Belén, develop 2.21.0).'
+  waiting: review
 
 13791:
-  next: 'Mía (DS numeric inputs #12379, Task 5): offset/blur/spread de la sombra + etiquetas largas del numeric-input* con «…» y tooltip. Draft 15-12 (develop 2.21.0). Falta adjuntar compare.png y german.png (/tmp/claude-1000/s/593262344404/scratchpad/diffs/shadow/).'
-  waiting: me
+  next: 'Mía (DS numeric inputs #12379, Task 5): offset/blur/spread de la sombra + etiquetas largas del numeric-input* con «…» y tooltip. En revisión 15-12 (Elena, develop 2.21.0).'
+  waiting: review
 
 13793:
-  next: 'Mía (DS numeric inputs #12379, Task 6): modal de nudge. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/nudge/compare.png).'
-  waiting: me
+  next: 'Mía (DS numeric inputs #12379, Task 6): modal de nudge. En revisión 15-12 (Elena, develop 2.21.0).'
+  waiting: review
 
 13794:
-  next: 'Mía (DS numeric inputs #12379, Task 1): borra la rama inalcanzable sin numeric inputs en radio y trazo (sin cambio visible, sustituye a #13755). Draft 15-12 (develop 2.21.0).'
+  next: 'Mía (DS numeric inputs #12379, Task 1): borra la rama inalcanzable sin numeric inputs en radio y trazo (sin cambio visible, sustituye a #13755). En revisión 15-12 (Elena, develop 2.21.0).'
   waiting: review
 
 13797:
-  next: 'Mía (DS text inputs y checkboxes #12380, Task 1 piloto): checkbox «Fix when scrolling» de constraints con checkbox*. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/constraints/compare.png).'
-  waiting: me
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 1 piloto): checkbox «Fix when scrolling» de constraints con checkbox*. En revisión 15-12 (Alex, develop 2.21.0).'
+  waiting: review
 
 13798:
-  next: 'Mía (DS text inputs y checkboxes #12380, Task 5): campo de valor de los atributos SVG con input* (max-length 100000). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/svg-attrs/compare.png).'
-  waiting: me
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 5): campo de valor de los atributos SVG con input* (max-length 100000). En revisión 15-12 (Alex, develop 2.21.0).'
+  waiting: review
 
 13799:
-  next: 'Mía (DS text inputs y checkboxes #12380, Task 2): checkbox «Show in exports» del relleno con checkbox*. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/fill/compare.png).'
-  waiting: me
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 2): checkbox «Show in exports» del relleno con checkbox*. En revisión 15-12 (Alex, develop 2.21.0).'
+  waiting: review
+
+13805:
+  next: 'Mía (épica DS #12375): borra los tests visuales de la migración (67 bloques + 10 fixtures) y la skill ya no los commitea. En revisión 15-12 (Belén, develop 2.21.0).'
+  waiting: review
+
