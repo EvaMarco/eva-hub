@@ -59,7 +59,7 @@
   status: todo
   links:
   - '#12379'
-  note: 'El DS no tiene uno: editable_select se queda hasta que lo haya. Enseñar el combobox de escala (sidebar/scale) como posible respuesta.'
+  note: 'El DS no tiene uno: editable_select se queda hasta que lo haya. Imagen y texto preparados el 15-12 (/tmp/claude-1000/s/593262344404/scratchpad/diffs/numeric-list/numeric-list.png), con el combobox de escala como posible respuesta.'
   added: 2026-12-15
 
 - title: 'Radios 6e: fondo del grupo de booleanas'
