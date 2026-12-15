@@ -451,3 +451,7 @@
 13798:
   next: 'Mía (DS text inputs y checkboxes #12380, Task 5): campo de valor de los atributos SVG con input* (max-length 100000). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/svg-attrs/compare.png).'
   waiting: me
+
+13799:
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 2): checkbox «Show in exports» del relleno con checkbox*. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/fill/compare.png).'
+  waiting: me
