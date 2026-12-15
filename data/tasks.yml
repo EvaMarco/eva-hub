@@ -56,7 +56,8 @@
   added: 2026-12-15
 
 - title: 'Pedir a diseño un campo numérico con lista de valores (tamaño de fuente y de rejilla)'
-  status: todo
+  status: done
+  done: 2026-12-15
   links:
   - '#12379'
   note: 'El DS no tiene uno: editable_select se queda hasta que lo haya. Imagen y texto preparados el 15-12 (/tmp/claude-1000/s/593262344404/scratchpad/diffs/numeric-list/numeric-list.png), con el combobox de escala como posible respuesta.'
