@@ -460,3 +460,6 @@
   next: 'Mía (épica DS #12375): borra los tests visuales de la migración (67 bloques + 10 fixtures) y la skill ya no los commitea. En revisión 15-12 (Belén, develop 2.21.0).'
   waiting: review
 
+13806:
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 3): checkbox de invitaciones del equipo con checkbox*, email fuera de la etiqueta. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/team-invitations/compare-zoom.png).'
+  waiting: me
