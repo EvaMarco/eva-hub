@@ -443,3 +443,11 @@
 13794:
   next: 'Mía (DS numeric inputs #12379, Task 1): borra la rama inalcanzable sin numeric inputs en radio y trazo (sin cambio visible, sustituye a #13755). Draft 15-12 (develop 2.21.0).'
   waiting: review
+
+13797:
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 1 piloto): checkbox «Fix when scrolling» de constraints con checkbox*. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/constraints/compare.png).'
+  waiting: me
+
+13798:
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 5): campo de valor de los atributos SVG con input* (max-length 100000). Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/svg-attrs/compare.png).'
+  waiting: me

@@ -19,6 +19,29 @@
 
 
 
+- title: 'Grupo 5 de la épica DS: text inputs y checkboxes (#12380)'
+  status: doing
+  links:
+  - '#12380'
+  - '#13797'
+  - '#13798'
+  note: 'Plan .agents/plans/2026-12-15-ds-text-inputs-checkboxes.md (revisado). Hechas: constraints (piloto), atributos SVG. Libres: relleno, equipo, debug. Sufijo de exportar espera a #13762 y área de grid a #13785; los renombrar en línea a diseño; exportar y sets de tokens al DS (estado mixto).'
+  added: 2026-12-15
+
+- title: 'Enviar a diseño: renombrar en línea, input* dense o seamless'
+  status: todo
+  links:
+  - '#12380'
+  note: 'Imagen A/B /tmp/claude-1000/s/593262344404/scratchpad/diffs/rename-ab/rename-ab.png y texto preparados el 15-12. Al responder, desbloquea ~13 PRs (Task 8).'
+  added: 2026-12-15
+
+- title: 'Pedir al DS: estado mixto en checkbox*'
+  status: todo
+  links:
+  - '#12380'
+  note: 'Lo necesitan el «seleccionar todo» del modal de exportar y los grupos de sets de tokens (Task 9). Texto preparado el 15-12.'
+  added: 2026-12-15
+
 - title: 'Grupo 4 de la épica DS: numeric inputs (#12379)'
   status: doing
   links:
