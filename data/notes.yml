@@ -463,3 +463,7 @@
 13806:
   next: 'Mía (DS text inputs y checkboxes #12380, Task 3): checkbox de invitaciones del equipo con checkbox*, email fuera de la etiqueta. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/team-invitations/compare-zoom.png).'
   waiting: me
+
+13807:
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 4): checkboxes del debug panel con checkbox* (solo debug, sin QA). Draft 15-12 (develop 2.21.0).'
+  waiting: review

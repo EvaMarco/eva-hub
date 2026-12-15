@@ -27,7 +27,8 @@
   - '#13798'
   - '#13799'
   - '#13806'
-  note: 'Plan .agents/plans/2026-12-15-ds-text-inputs-checkboxes.md (revisado). Hechas: constraints (piloto), atributos SVG, relleno, invitaciones del equipo. Libre: debug. Sufijo de exportar espera a #13762 y área de grid a #13785; los renombrar en línea a diseño; exportar y sets de tokens al DS (estado mixto).'
+  - '#13807'
+  note: 'Plan .agents/plans/2026-12-15-ds-text-inputs-checkboxes.md (revisado). Hechas: constraints (piloto), atributos SVG, relleno, invitaciones del equipo, debug. No queda ninguna libre. Sufijo de exportar espera a #13762 y área de grid a #13785; los renombrar en línea a diseño; exportar y sets de tokens al DS (estado mixto).'
   added: 2026-12-15
 
 - title: 'Enviar a diseño: renombrar en línea, input* dense o seamless'
