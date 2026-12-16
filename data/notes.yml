@@ -461,9 +461,45 @@
   waiting: review
 
 13806:
-  next: 'Mía (DS text inputs y checkboxes #12380, Task 3): checkbox de invitaciones del equipo con checkbox*, email fuera de la etiqueta. Draft 15-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/593262344404/scratchpad/diffs/team-invitations/compare-zoom.png).'
-  waiting: me
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 3): checkbox de invitaciones del equipo con checkbox*, email fuera de la etiqueta. En revisión 16-12 (Elena, develop 2.21.0).'
+  waiting: review
 
 13807:
-  next: 'Mía (DS text inputs y checkboxes #12380, Task 4): checkboxes del debug panel con checkbox* (solo debug, sin QA). Draft 15-12 (develop 2.21.0).'
+  next: 'Mía (DS text inputs y checkboxes #12380, Task 4): checkboxes del debug panel con checkbox* (solo debug, sin QA). En revisión 16-12 (Elena, develop 2.21.0).'
+  waiting: review
+
+13819:
+  next: 'Mía (DS tooltips #12545, piloto Task 1+2): tooltips DS en la cabecera del workspace y barras. En revisión 16-12 (Luis, develop 2.21.0).'
+  waiting: review
+
+13822:
+  next: 'Mía (DS tooltips #12545): capas y páginas; truncated-text* pasa props extra. En revisión 16-12 (Luis, develop 2.21.0).'
+  waiting: review
+
+13824:
+  next: 'Mía (DS radios #12378, 6c+6d): radios de layout container flex y grid. Mismo fichero que #13828. En revisión 16-12 (Alex, develop 2.21.0).'
+  waiting: review
+
+13826:
+  next: 'Mía (DS radios #12378, 6b): sentido y dirección de las interacciones con radio-buttons*, e2e nuevo. En revisión 16-12 (Alex, develop 2.21.0).'
+  waiting: review
+
+13828:
+  next: 'Mía (DS numeric inputs #12379, Task 4): numeric-input* en layout container (sin fallback) + opción --input-border-radius del DS para el valor de pista. Mismo fichero que #13824. En revisión 16-12 (Alex, develop 2.21.0).'
+  waiting: review
+
+13830:
+  next: 'Mía (DS tooltips #12545, Task 5): paleta de color, de textos y hash del historial. En revisión 16-12 (Elena, develop 2.21.0).'
+  waiting: review
+
+13831:
+  next: 'Mía (DS tooltips #12545, Task 12): logo de auth sin title, aria-label «Penpot» (sin tooltip: el nombre ya se ve). En revisión 16-12 (Belén, develop 2.21.0).'
+  waiting: review
+
+13834:
+  next: 'Mía (DS tooltips #12545, Task 4): panel de assets y modal de librerías (colores esperan a #12380). En revisión 16-12 (Elena, develop 2.21.0).'
+  waiting: review
+
+13837:
+  next: 'Mía (DS tooltips #12545, Task 10b): dashboard y ajustes; menú lateral espera a #13601. Incluye el cambio de truncated-text* de #13822. En revisión 16-12 (Luis, develop 2.21.0).'
   waiting: review

@@ -19,6 +19,19 @@
 
 
 
+- title: 'Grupo DS tooltips (#12545)'
+  status: doing
+  links:
+  - '#12545'
+  - '#13819'
+  - '#13822'
+  - '#13830'
+  - '#13831'
+  - '#13834'
+  - '#13837'
+  note: 'Plan .agents/plans/2026-12-15-ds-tooltips.md. En revisión 16-12: cabecera (piloto), capas/páginas, paletas, auth, assets, dashboard. Libre: Task 13 (title dentro de componentes DS). Esperan: 8 (Task 1b en #13819), 9 (#12777/#12198), 6/7/11 (PRs abiertas), menú lateral del dashboard (#13601), colores de assets (#12380).'
+  added: 2026-12-16
+
 - title: 'Grupo 5 de la épica DS: text inputs y checkboxes (#12380)'
   status: doing
   links:
@@ -52,7 +65,8 @@
   - '#13791'
   - '#13793'
   - '#13794'
-  note: 'Plan .agents/plans/2026-12-15-ds-numeric-inputs.md (revisado). Hechas: fallback radio+trazo, sombra, nudge. El resto espera a mis PRs abiertas en los mismos ficheros (#13430 #13788 #13786 #13433 #13784 #13785), a #13267 (opacidad y gradientes) y a diseño (editable_select).'
+  - '#13828'
+  note: 'Plan .agents/plans/2026-12-15-ds-numeric-inputs.md (revisado). Hechas: fallback radio+trazo, sombra, nudge, layout container (#13828, en revisión 16-12; comentario de features.cljc espera Tasks 2-3). El resto espera a mis PRs abiertas en los mismos ficheros (#13430 #13788 #13786 #13433 #13784 #13785), a #13267 (opacidad y gradientes) y a diseño (editable_select).'
   added: 2026-12-15
 
 - title: 'Pedir a diseño un campo numérico con lista de valores (tamaño de fuente y de rejilla)'
