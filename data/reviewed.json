@@ -1,5 +1,85 @@
 [
  {
+  "number": 13703,
+  "title": ":bug: Fix rejected saves after edits inside a main and after a rollback",
+  "url": "https://github.com/penpot/penpot/pull/13703",
+  "first_review": "2026-12-14T12:17:48Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13684,
+  "title": ":bug: Accept font weight names that are also color names",
+  "url": "https://github.com/penpot/penpot/pull/13684",
+  "first_review": "2026-12-14T08:49:53Z",
+  "outcome": "approved",
+  "merged_by_me": true
+ },
+ {
+  "number": 13676,
+  "title": ":bug: Keep percentage dimension tokens from resolving to a fraction",
+  "url": "https://github.com/penpot/penpot/pull/13676",
+  "first_review": "2026-12-11T12:10:20Z",
+  "outcome": "approved",
+  "merged_by_me": true
+ },
+ {
+  "number": 13677,
+  "title": ":bug: Resolve typography and shadow form fields with tokenscript",
+  "url": "https://github.com/penpot/penpot/pull/13677",
+  "first_review": "2026-12-11T11:09:25Z",
+  "outcome": "approved",
+  "merged_by_me": true
+ },
+ {
+  "number": 13717,
+  "title": ":bug: Fix render-wasm crash on shapes without id",
+  "url": "https://github.com/penpot/penpot/pull/13717",
+  "first_review": "2026-12-11T10:25:09Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13674,
+  "title": ":bug: Apply text case tokens written with capital letters",
+  "url": "https://github.com/penpot/penpot/pull/13674",
+  "first_review": "2026-12-11T09:53:14Z",
+  "outcome": "approved",
+  "merged_by_me": true
+ },
+ {
+  "number": 13634,
+  "title": ":bug: Keep invalid set ids out of the tokens status",
+  "url": "https://github.com/penpot/penpot/pull/13634",
+  "first_review": "2026-12-10T10:01:02Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13509,
+  "title": ":bug: Clear the focus ring on History menus closed with Escape",
+  "url": "https://github.com/penpot/penpot/pull/13509",
+  "first_review": "2026-12-09T13:03:20Z",
+  "outcome": "approved",
+  "merged_by_me": true
+ },
+ {
+  "number": 13501,
+  "title": ":zap: Remove reflection from backend application code",
+  "url": "https://github.com/penpot/penpot/pull/13501",
+  "first_review": "2026-12-09T10:45:48Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
+  "number": 13635,
+  "title": ":bug: Open shared viewer links whose section was decoded to §",
+  "url": "https://github.com/penpot/penpot/pull/13635",
+  "first_review": "2026-12-09T10:34:39Z",
+  "outcome": "approved",
+  "merged_by_me": false
+ },
+ {
   "number": 13494,
   "title": ":bug: Keep workspace context menus inside the window",
   "url": "https://github.com/penpot/penpot/pull/13494",
@@ -13,7 +93,7 @@
   "url": "https://github.com/penpot/penpot/pull/13306",
   "first_review": "2026-12-03T09:21:07Z",
   "outcome": "approved",
-  "merged_by_me": false
+  "merged_by_me": true
  },
  {
   "number": 13481,
@@ -284,7 +364,7 @@
   "title": "cursors: scale canvas cursors with the OS cursor size preference",
   "url": "https://github.com/penpot/penpot/pull/12993",
   "first_review": "2026-11-12T17:07:15Z",
-  "outcome": "pending",
+  "outcome": "rejected",
   "merged_by_me": false
  },
  {
@@ -316,7 +396,7 @@
   "title": ":bug: Show copied state only after a successful clipboard write",
   "url": "https://github.com/penpot/penpot/pull/12658",
   "first_review": "2026-11-12T10:08:51Z",
-  "outcome": "pending",
+  "outcome": "rejected",
   "merged_by_me": false
  },
  {
@@ -324,7 +404,7 @@
   "title": ":bug: Fix sitemap minimum height to prevent hiding pages",
   "url": "https://github.com/penpot/penpot/pull/12999",
   "first_review": "2026-11-12T09:16:56Z",
-  "outcome": "pending",
+  "outcome": "rejected",
   "merged_by_me": false
  },
  {
@@ -332,7 +412,7 @@
   "title": ":bug: Prevent multiline wrapping in context menu items (#12320)",
   "url": "https://github.com/penpot/penpot/pull/12836",
   "first_review": "2026-11-11T11:42:50Z",
-  "outcome": "pending",
+  "outcome": "rejected",
   "merged_by_me": false
  },
  {
@@ -372,8 +452,8 @@
   "title": ":bug: Fix selection jumping to another shape after a move drag",
   "url": "https://github.com/penpot/penpot/pull/10998",
   "first_review": "2026-11-10T09:20:51Z",
-  "outcome": "pending",
-  "merged_by_me": false
+  "outcome": "approved",
+  "merged_by_me": true
  },
  {
   "number": 12059,

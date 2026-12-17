@@ -493,7 +493,7 @@
   waiting: me
 
 13848:
-  next: 'Mía (DS numeric #12379, Task 8): coordenadas de celda del grid con numeric-input*, e2e nuevo. Draft 17-12 encima de #13828 (ya mergeada): falta rebase sobre develop. Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-grid-cell/compare.png).'
+  next: 'Mía (DS numeric #12379, Task 8): coordenadas de celda del grid con numeric-input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-grid-cell/compare.png).'
   waiting: me
 
 13851:
@@ -501,7 +501,7 @@
   waiting: me
 
 13852:
-  next: 'Mía (DS text inputs #12380, Task 7): nombre de área del grid con input*, e2e nuevo. Draft 17-12 encima de #13848: rebase tras #13848. Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/text-grid-area-name/compare.png).'
+  next: 'Mía (DS text inputs #12380, Task 7): nombre de área del grid con input*, e2e nuevo. Draft 17-12 encima de #13848 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/text-grid-area-name/compare.png).'
   waiting: me
 
 13853:
