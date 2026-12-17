@@ -527,3 +527,7 @@
 13868:
   next: 'Mía (DS modales #12543, tarea 4): diálogos de ajustes en dialog*. Draft 17-12 sobre #13854. Confirmar importar atajos → large y adjuntar compare.png. Suscripción en otra PR.'
   waiting: me
+
+13869:
+  next: 'Mía (DS menús #12544, tarea 5): menús importar/exportar de atajos y tokens. Draft 17-12 (develop 2.21.0). Adjuntar compare.png.'
+  waiting: me
