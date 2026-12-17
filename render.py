@@ -486,9 +486,22 @@ def build():
     states = (("merged", "Mergeadas"), ("open", "En revisión"), ("draft", "Draft"), ("closed", "Cerradas"))
     gstate = {"merged": "Mergeada", "open": "En revisión", "draft": "Draft", "closed": "Cerrada", "unknown": "?"}
 
+    def estimate_of(g):
+        # Estimated total of PRs: data/epic.yml when the group has an
+        # entry, else the zone inventory (~issues, data/zones.yml).
+        est = estimates.get(g["number"]) or {}
+        if est.get("estimate"):
+            return est
+        zg = zones.get(g["number"])
+        if zg and zg.get("issues"):
+            return {"estimate": zg["issues"],
+                    "note": "Inventario de zonas (~issues), sin estimación propia todavía",
+                    "updated": zones_data.get("generated", "")}
+        return {}
+
     def todo(g):
-        # Estimated PRs not opened yet (data/epic.yml), never negative.
-        est = (estimates.get(g["number"]) or {}).get("estimate")
+        # Estimated PRs not opened yet, never negative.
+        est = estimate_of(g).get("estimate")
         return max(0, est - len(g["prs"])) if est else 0
 
     def group_bar(g):
@@ -517,7 +530,7 @@ def build():
     def group_view(g):
         prs = g["prs"]
         _, bar = group_bar(g)
-        est = estimates.get(g["number"]) or {}
+        est = estimate_of(g)
         est_html = (f'<p class="muted est">Estimación: ~{est["estimate"]} PRs en total '
                     f'({e(str(est.get("updated", "")))}). {e(est.get("note", ""))}</p>') if est.get("estimate") else ""
         drift = [p for p in prs
