@@ -267,10 +267,6 @@
   next: 'Mía (DS selects #12377, Task 6): fm/select con select* + portal (8 selects: modales de miembros, webhook, feedback, ajustes, onboarding). Feedback estrena placeholder «Select a type» (en/es). Depende de #13759. Lista para revisión 14-12 (develop 2.21.0), asignada a superalex.'
   waiting: review
 
-13761:
-  next: 'Mía (DS selects #12377, Task 7): select de librería del panel de swap de componentes. Lista para revisión 14-12 (develop 2.21.0), asignada a belen-albeza. Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/swap/compare.png).'
-  waiting: me
-
 13762:
   next: 'Mía (DS selects #12377, Task 7): formato y escala de exportación en Design e Inspect. select* con portal ahora respeta --dropdown-width (listas de Design a 80px); en Inspect la escala es tan ancha como el formato. Lista para revisión 14-12 (develop 2.21.0), asignada a luisddm.'
   waiting: review
@@ -404,10 +400,6 @@
   next: 'Mía (DS radios #12378, piloto Task 1): orientación del board con la herramienta board. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/frame/compare.png). La de medidas (2e) espera a que se fusione.'
   waiting: review
 
-13773:
-  next: 'Mía (DS radios #12378, Task 2b): botones HTML/SVG del código en Inspect. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/inspect-code/compare.png).'
-  waiting: review
-
 13774:
   next: 'Mía (DS radios #12378, Task 2c): vista lista/cuadrícula de componentes en Assets. Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/assets-view/compare.png).'
   waiting: review
@@ -476,24 +468,8 @@
   next: 'Mía (DS tooltips #12545): capas y páginas; truncated-text* pasa props extra. En revisión 16-12 (Luis, develop 2.21.0).'
   waiting: review
 
-13824:
-  next: 'Mía (DS radios #12378, 6c+6d): radios de layout container flex y grid. Mismo fichero que #13828. En revisión 16-12 (Alex, develop 2.21.0).'
-  waiting: review
-
-13826:
-  next: 'Mía (DS radios #12378, 6b): sentido y dirección de las interacciones con radio-buttons*, e2e nuevo. En revisión 16-12 (Alex, develop 2.21.0).'
-  waiting: review
-
-13828:
-  next: 'Mía (DS numeric inputs #12379, Task 4): numeric-input* en layout container (sin fallback) + opción --input-border-radius del DS para el valor de pista. Mismo fichero que #13824. En revisión 16-12 (Alex, develop 2.21.0).'
-  waiting: review
-
 13830:
   next: 'Mía (DS tooltips #12545, Task 5): paleta de color, de textos y hash del historial. En revisión 16-12 (Elena, develop 2.21.0).'
-  waiting: review
-
-13831:
-  next: 'Mía (DS tooltips #12545, Task 12): logo de auth sin title, aria-label «Penpot» (sin tooltip: el nombre ya se ve). En revisión 16-12 (Belén, develop 2.21.0).'
   waiting: review
 
 13834:
@@ -503,3 +479,31 @@
 13837:
   next: 'Mía (DS tooltips #12545, Task 10b): dashboard y ajustes; menú lateral espera a #13601. Incluye el cambio de truncated-text* de #13822. En revisión 16-12 (Luis, develop 2.21.0).'
   waiting: review
+
+13845:
+  next: 'Mía (DS tooltips #12545, Task 13 parte 1): tooltip* en avatar* y option* del DS (sin title nativo). Draft 17-12 (develop 2.21.0). Falta adjuntar captura.'
+  waiting: me
+
+13846:
+  next: 'Mía (DS numeric #12379, Task 2): sin fallback en capa y medidas + posición de nodos con numeric-input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-layer-measures/compare.png).'
+  waiting: me
+
+13847:
+  next: 'Mía (DS numeric #12379, Task 3): sin fallback en layout element + z-index con numeric-input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-layout-item/compare.png).'
+  waiting: me
+
+13848:
+  next: 'Mía (DS numeric #12379, Task 8): coordenadas de celda del grid con numeric-input*, e2e nuevo. Draft 17-12 encima de #13828 (ya mergeada): falta rebase sobre develop. Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-grid-cell/compare.png).'
+  waiting: me
+
+13851:
+  next: 'Mía (DS text inputs #12380, Task 6): sufijo de exportación (Design e Inspect) con input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/text-export-suffix/compare.png).'
+  waiting: me
+
+13852:
+  next: 'Mía (DS text inputs #12380, Task 7): nombre de área del grid con input*, e2e nuevo. Draft 17-12 encima de #13848: rebase tras #13848. Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/text-grid-area-name/compare.png).'
+  waiting: me
+
+13853:
+  next: 'Mía (DS radios #12378, 6a): lista/rejilla del panel de swap con radio-buttons*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/radios-component-swap/compare.png).'
+  waiting: me
