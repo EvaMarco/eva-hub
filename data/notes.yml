@@ -511,3 +511,11 @@
 13854:
   next: 'Mía (DS modales #12543, piloto): puente dialog* + confirm y alert con el modal del DS, portales como top layer, e2e + story test. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/modals-pilot/compare.png). Preguntar a diseño: sangrado del texto y ancho small.'
   waiting: me
+
+13860:
+  next: 'Mía (DS menús #12544, tarea 1): selección con tick y secciones en el menú del DS. Draft 17-12 (develop 2.21.0). Adjuntar captura de la story y enseñarla a diseño.'
+  waiting: me
+
+13861:
+  next: 'Mía (DS menús #12544, piloto): menús del historial con el menú del DS. Draft 17-12 (develop 2.21.0). Adjuntar compare.png.'
+  waiting: me
