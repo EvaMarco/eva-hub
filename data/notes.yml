@@ -507,3 +507,7 @@
 13853:
   next: 'Mía (DS radios #12378, 6a): lista/rejilla del panel de swap con radio-buttons*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/radios-component-swap/compare.png).'
   waiting: me
+
+13854:
+  next: 'Mía (DS modales #12543, piloto): puente dialog* + confirm y alert con el modal del DS, portales como top layer, e2e + story test. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/modals-pilot/compare.png). Preguntar a diseño: sangrado del texto y ancho small.'
+  waiting: me
