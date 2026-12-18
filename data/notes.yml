@@ -481,7 +481,7 @@
   waiting: review
 
 13845:
-  next: 'Mía (DS tooltips #12545, Task 13 parte 1): tooltip* en avatar* y option* del DS (sin title nativo). Draft 17-12 (develop 2.21.0). Falta adjuntar captura.'
+  next: 'Mía (DS tooltips #12545, Task 13 parte 1): tooltip* en avatar* y option*. Ready, superalex. 18-12: review del bot (cambios pedidos) → F1 (title como descripción accesible) y F2 (tamaños con style inline) arreglados y subidos (ff48e7bb7a). F3 (nombre duplicado del avatar) pendiente: necesita opt-out de aria-label en tooltip*; responder el hilo con el texto preparado.'
   waiting: me
 
 13846:
@@ -489,7 +489,7 @@
   waiting: me
 
 13847:
-  next: 'Mía (DS numeric #12379, Task 3): sin fallback en layout element + z-index con numeric-input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-layout-item/compare.png).'
+  next: 'Mía (DS numeric #12379, Task 3): layout element + z-index con numeric-input*. Ready, superalex. 18-12: F1 del bot arreglado (el e2e reselecciona la capa y comprueba el valor guardado, b4ef6e31f1). Responder/resolver el hilo.'
   waiting: me
 
 13848:
@@ -509,8 +509,8 @@
   waiting: me
 
 13854:
-  next: 'Mía (DS modales #12543, piloto): puente dialog* + confirm y alert con el modal del DS, portales como top layer, e2e + story test. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/modals-pilot/compare.png). Preguntar a diseño: sangrado del texto y ancho small.'
-  waiting: me
+  next: 'Mía (DS modales #12543, piloto): puente dialog* + confirm y alert. Ready, elenatorro. 18-12: arreglo del cuerpo del modal DS (flex en vez de grid: sin hueco bajo diálogos sin pie, 8d277b5478); las 4 PRs apiladas rebasadas encima.'
+  waiting: review
 
 13860:
   next: 'Mía (DS menús #12544, tarea 1): selección con tick y secciones en el menú del DS. Ready 17-12, asignada a belen-albeza. Enseñar la captura a diseño antes de las áreas con tick.'
@@ -521,13 +521,29 @@
   waiting: review
 
 13867:
-  next: 'Mía (DS modales #12543, tarea 2): diálogos de equipo en dialog*, sobre #13854. Ready 17-12, asignada a elenatorro. Confirmar anchos (crear equipo, webhook, restringidas → medium).'
+  next: 'Mía (DS modales #12543, tarea 2): diálogos de equipo en dialog*, sobre #13854. Ready, elenatorro. Rebasada 18-12 sobre el arreglo del piloto. Confirmar anchos (crear equipo, webhook, restringidas → medium).'
   waiting: review
 
 13868:
-  next: 'Mía (DS modales #12543, tarea 4): diálogos de ajustes en dialog*, sobre #13854. Ready 17-12, asignada a elenatorro. Confirmar importar atajos → large. Suscripción en otra PR.'
+  next: 'Mía (DS modales #12543, tarea 4): diálogos de ajustes en dialog*, sobre #13854. Ready, elenatorro. Rebasada 18-12 sobre el arreglo del piloto. Confirmar importar atajos → large.'
   waiting: review
 
 13869:
-  next: 'Mía (DS menús #12544, tarea 5): menús importar/exportar de atajos y tokens. Ready 17-12, asignada a superalex.'
+  next: 'Mía (DS menús #12544, tarea 5): menús importar/exportar de atajos y tokens. Ready, superalex. 18-12: bot aprueba; F1+F2 opcionales hechos (ba22ad96ee).'
+  waiting: review
+
+13877:
+  next: 'Mía (DS modales #12543, tarea 3): importar, exportar, actualizaciones y librería compartida (8 diálogos) en dialog*, sobre #13854. Escape cancela; fuera use-escape-handler. Draft 18-12, captura adjunta. Importar 720 → large (Eva: vale por ahora).'
+  waiting: me
+
+13878:
+  next: 'Mía (DS modales #12543, tareas 4+5): suscripción y Nitrate (8 diálogos) en dialog*, sobre #13854. Draft 18-12, captura adjunta. Los de 548 → large (Eva).'
+  waiting: me
+
+13879:
+  next: 'Mía (DS modales #12543, tarea 6 parte 1): librerías y plugins (6 diálogos) en dialog*, sobre #13854. Draft 18-12. Falta adjuntar captura (/tmp/claude-1000/s/366869282935/scratchpad/diffs/modals-workspace-libs/compare.png).'
+  waiting: me
+
+13881:
+  next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto.'
   waiting: review

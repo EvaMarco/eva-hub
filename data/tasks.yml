@@ -19,6 +19,20 @@
 
 
 
+- title: 'Grupo DS modales (#12543)'
+  status: doing
+  added: '2026-12-18'
+  links:
+  - https://github.com/penpot/penpot/issues/12543
+  note: 'Plan .agents/plans/2026-12-17-ds-modals.md. PRs sobre el piloto #13854: equipo #13867, ajustes #13868, importar/exportar #13877, suscripción y Nitrate #13878, librerías y plugins #13879. Siguiente: tarea 6 parte 2 (archivo restaurado, WebGL, nudge, ayuda de variantes, grupos de assets), luego 7 tokens (mirar PRs del equipo de tokens) y 8 login del visor. Release notes y onboarding esperan a diseño.'
+
+- title: 'tooltip*: opción para no poner aria-label automático'
+  status: todo
+  added: '2026-12-18'
+  links:
+  - https://github.com/penpot/penpot/pull/13845
+  note: 'F3 de la review del bot en #13845: el avatar expone su nombre dos veces (aria-label del trigger + alt de la imagen). Hace falta un opt-out en tooltip*; PR de seguimiento.'
+
 - title: 'Grupo DS tooltips (#12545)'
   status: doing
   links:
