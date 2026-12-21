@@ -592,3 +592,6 @@
   next: 'Externa (J21NIANYI): export de fichero en plugins vía export jobs (+254/−29). Asignada a niwinz; pendiente de revisar (la más grande de las de frontend).'
   waiting: review
 
+13504:
+  next: 'floscr: sets de tokens de librería leídos solo al usarse. Se la queda Alonso (21-12); nuestra revisión no se publicó (se la pasé a él).'
+  status: hidden
