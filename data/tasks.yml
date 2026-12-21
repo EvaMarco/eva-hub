@@ -36,7 +36,7 @@
   - '21-12 mergeadas: #13741 #13918 #13921 #13663 #13846 #13848 #13860 #13861 #13784; #13385 cerrada (cubierta por #13921)'
   - 'Pendientes de CI para mergear: #13924 (flaky relanzados), #13958, #13821 (externas aprobadas); #13852 tras el push'
   - 'Mensajes a revisores enviados: Luis (#13663 #13546 #13822 #13846 #13848 #13860 #13861), Elena (#13784 #13852 #13867 #13868 #13878), Alex (#13847 #13879), Belén (#13819)'
-  - '#13654 pasada a Andrés (mensaje enviado 21-12): reasignar o mover a 2.22 según conteste'
+  - '#13654: se la queda Andrés (asignada a hirunatan)'
   - '#13915 sin asignar (tooling, no es de la 2.21)'
   - '21-12: PRs de Elena reasignadas: #13867 #13868 #13878 → Alex, #13784 #13852 → Luis'
   note: 'Fuera de la 2.21: #13377 (espera interp#8), #13267 (estructura de fichero, en discusión). #13742 la lleva niwinz (#13814, externa).'
