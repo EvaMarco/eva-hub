@@ -28,6 +28,7 @@
   - '#13654 pasada a Andrés (mensaje enviado 21-12): reasignar o mover a 2.22 según conteste'
   - '#12863: comprobar si sigue pasando o cerrar'
   - '#13915 sin asignar (tooling, no es de la 2.21)'
+  - '21-12: PRs de Elena reasignadas: #13867 #13868 #13878 → Alex, #13784 #13852 → Luis'
   note: 'Fuera de la 2.21: #13377 (espera interp#8), #13267 (estructura de fichero, en discusión). #13742 la lleva niwinz (#13814, externa).'
 
 - title: 'Errores de producción 21-12: PRs abiertas por clase'

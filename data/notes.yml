@@ -521,11 +521,11 @@
   waiting: review
 
 13867:
-  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Elena (mensaje enviado).'
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Reasignada de Elena a Alex.'
   waiting: review
 
 13868:
-  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Elena (mensaje enviado).'
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Reasignada de Elena a Alex.'
   waiting: review
 
 13869:
@@ -537,7 +537,7 @@
   waiting: me
 
 13878:
-  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Elena (mensaje enviado).'
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Reasignada de Elena a Alex.'
   waiting: review
 
 13879:
@@ -599,3 +599,11 @@
 13936:
   next: 'Mía, clase 274 (path con flags de arco inválidos): mensaje con sentido + 400 de validación, como pidió backend. no issue required. 21-12: los dos commits subidos (d6d052bf3e).'
   waiting: review
+
+13923:
+  next: 'Mía, clase 955. MERGEADA 21-12 (236910b000). Pasar #13939 a Product review.'
+  status: done
+
+13920:
+  next: 'Mía, clase 50. MERGEADA 21-12 (cfee21e92b). Pasar #13938 a Product review.'
+  status: done
