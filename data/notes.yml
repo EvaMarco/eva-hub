@@ -219,7 +219,7 @@
   waiting: review
 
 13425:
-  status: waiting
+  status: hidden
   next: 'Código de Alotor. 11-12: revisión conjunta con #13476 en 4 áreas, comentario publicado. Bloqueantes: B1 seguridad (tokens source sin permisos, avisado a Alotor), nombres con !, sin CI (draft). Medios: F6 C1 C2 W2 W3 B2-B4. Esperando a Alotor.'
   waiting: review
 
