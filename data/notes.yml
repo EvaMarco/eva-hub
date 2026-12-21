@@ -369,7 +369,7 @@
   status: done
 
 13716:
-  next: 'Cierra #13715 (serie uuid-assert). 21-12: Frontend Tests falló por el test flaky de persistencia (no es de la PR), job relanzado. Esperando CI y revisión.'
+  next: 'Cierra #13715 (serie uuid-assert). 21-12: rebasada sobre staging (conflicto solo en una memoria .serena) y subida; tests de migraciones OK. Esperando CI y revisión.'
   waiting: review
 
 13674:
@@ -406,10 +406,6 @@
 
 13775:
   next: 'Mía (DS radios #12378, Task 2d): formularios de tokens de sombra y tipografía (individual/referencia). Draft 14-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/221818514394/scratchpad/diffs/token-forms/compare.png). Choca con #13687 (floscr): rebase.'
-  waiting: review
-
-13784:
-  next: 'Mía (DS radios #12378, Task 3: transformación de texto de la tipografía). En revisión 15-12 (Luis, develop 2.21.0).'
   waiting: review
 
 13785:
@@ -484,24 +480,16 @@
   next: 'Mía (DS tooltips #12545, Task 13 parte 1): tooltip* en avatar* y option*. Ready, superalex. Bot F1+F2 arreglados (ff48e7bb7a); 21-12 respondidos los tres hilos; F3 (nombre duplicado del avatar) queda para un follow-up (opt-out de aria-label en tooltip*).'
   waiting: review
 
-13846:
-  next: 'Mía (DS numeric #12379, Task 2): sin fallback en capa y medidas + posición de nodos con numeric-input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-layer-measures/compare.png).'
-  waiting: me
-
 13847:
   next: 'Mía (DS numeric inputs). 21-12: rebasada 2 veces; test de restricciones adaptado al input DS (c0c2882673); team_container arreglado en develop (#13955). Asignada a Alex: mensaje enviado para revisar antes del jueves.'
   waiting: review
-
-13848:
-  next: 'Mía (DS numeric #12379, Task 8): coordenadas de celda del grid con numeric-input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/numeric-grid-cell/compare.png).'
-  waiting: me
 
 13851:
   next: 'Mía (DS text inputs #12380, Task 6): sufijo de exportación (Design e Inspect) con input*, e2e nuevo. Draft 17-12 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/text-export-suffix/compare.png).'
   waiting: me
 
 13852:
-  next: 'Mía (DS text inputs #12380, Task 7): nombre de área del grid con input*, e2e nuevo. Draft 17-12 encima de #13848 (develop 2.21.0). Falta adjuntar captura (/tmp/claude-1000/s/736700337866/scratchpad/diffs/text-grid-area-name/compare.png).'
+  next: 'Mía (DS text inputs #12380, Task 7): nombre de área del grid con input*. Aprobada por Luis. 21-12: #13848 mergeada; rebasada sobre develop (mismos commits). Push pendiente; luego mergear con CI verde.'
   waiting: me
 
 13853:
@@ -511,14 +499,6 @@
 13854:
   next: 'Piloto de modales: CERRADA 21-12, sus commits entraron con el squash de #13877.'
   status: done
-
-13860:
-  next: 'Mía (DS menús #12544, tarea 1): selección con tick y secciones en el menú del DS. Ready 17-12, asignada a luisddm (21-12, Belén de vacaciones). Enseñar la captura a diseño antes de las áreas con tick.'
-  waiting: review
-
-13861:
-  next: 'Mía (DS menús #12544, piloto): menús del historial con el menú del DS. Ready 17-12, asignada a luisddm (21-12, Belén de vacaciones).'
-  waiting: review
 
 13867:
   next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Reasignada de Elena a Alex.'
@@ -548,17 +528,9 @@
   next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto. 21-12: #13880 enlazada a mano (en staging el Closes no enlaza) y checks en verde.'
   waiting: review
 
-13741:
-  next: 'floscr (externo): unidades de tokens de dimensión, fijada a tokenscript v0.6.0. 21-12: mergear en cuanto acabe el CI (vigilándolo).'
-  status: doing
-
 13906:
   next: 'pabloalba: el main pegado sobre otro main pierde el flag de raíz (cierra #13697). APROBADA 21-12 con nota F1 (los pasos de #13697 no son el caso arreglado). Pablo mergea.'
   status: done
-
-13918:
-  next: 'Mía, clase 34 (import con un fichero que falla). Cierra #13937. staging 2.20.1. Esperando revisión.'
-  waiting: review
 
 13919:
   next: 'Mía, clase 33 (filtro Inkeep en Firefox). no issue required. staging 2.20.1. Esperando revisión.'
@@ -566,10 +538,6 @@
 
 13920:
   next: 'Mía, clase 50 (zoom del visor sin boards). Cierra #13938. staging 2.20.1. Esperando revisión.'
-  waiting: review
-
-13921:
-  next: 'Mía, clase 78 (añadir color con ref de librería). Cierra #13384. staging 2.20.1. Esperando revisión.'
   waiting: review
 
 13922:
@@ -581,8 +549,8 @@
   waiting: review
 
 13924:
-  next: 'Mía, clase 8 (no reportar bucles de 1 vuelta). no issue required. staging 2.20.1. Esperando revisión.'
-  waiting: review
+  next: 'Mía, clase 8 (no reportar bucles de 1 vuelta). Aprobada por Pablo. 21-12: Backend y Frontend rojos por tests flaky (climit, persistencia), jobs relanzados. Mergear con CI verde.'
+  waiting: ci
 
 13925:
   next: 'Mía, clase 64 (removeChild con traductores/extensiones). Cierra #13940. staging 2.20.1. Falta probar a mano con Chrome Translate. Esperando revisión.'
@@ -597,7 +565,7 @@
   waiting: review
 
 13936:
-  next: 'Mía, clase 274 (path con flags de arco inválidos): mensaje con sentido + 400 de validación, como pidió backend. no issue required. 21-12: los dos commits subidos (d6d052bf3e).'
+  next: 'Mía, clase 274 (path con flags de arco inválidos): mensaje con sentido + 400 de validación. 21-12: Frontend Tests rojo por el flaky de persistencia (#13935), job relanzado. Esperando CI y revisión.'
   waiting: review
 
 13923:
@@ -607,3 +575,20 @@
 13920:
   next: 'Mía, clase 50. MERGEADA 21-12 (cfee21e92b). Pasar #13938 a Product review.'
   status: done
+
+13958:
+  next: 'Externa (minwookshin, Closes #13900): tooltips del DS sin pointer-events. Aprobada 21-12, CI lanzado (ci:run + runs aprobados). Mergear con CI verde.'
+  waiting: ci
+
+13959:
+  next: 'Externa (minwookshin, Closes #13901): Enter activa el botón enfocado. 21-12: pedidos cambios (F1: solo con :focus-visible, si no rompe Enter tras click de ratón). CI sin lanzar.'
+  waiting: other
+
+13821:
+  next: 'Externa (samuelmbabhazi, Closes #13739): findByName/findById de fuentes prefieren coincidencia exacta. Aprobada 21-12, milestone 2.21.0 (PR + issue), CI lanzado. Mergear con CI verde.'
+  waiting: ci
+
+12525:
+  next: 'Externa (J21NIANYI): export de fichero en plugins vía export jobs (+254/−29). Asignada a niwinz; pendiente de revisar (la más grande de las de frontend).'
+  waiting: review
+
