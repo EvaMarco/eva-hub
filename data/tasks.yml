@@ -19,6 +19,16 @@
 
 
 
+- title: 'Traspaso de la migración al DS a Luis (vacaciones)'
+  status: waiting
+  waiting: other
+  added: '2026-12-21'
+  links:
+  - https://github.com/penpot/penpot/issues/12375
+  - https://gist.github.com/EvaMarco/ca87a70b62db4f53a32e55ffbbf7eda6
+  - https://gist.github.com/EvaMarco/7eccec3e339ca27db4694366b713b0e8
+  note: 'Planes de los 8 grupos actualizados a 21-12 (sección Status) y publicados en gist secreto; tablas de PRs de las issues de grupo al día; grupos empezados asignados a Eva e In progress. Nota para Luis redactada (resumen por grupo, PRs suyas aprobadas por Belén pendientes de merge, bloqueos de diseño). Grupos sin plan (#12546 #12547 #12548 #12695 #12549) los planifica él.'
+
 - title: 'Cerrar la 2.21 antes de vacaciones (jueves 24-12)'
   status: doing
   added: '2026-12-21'
