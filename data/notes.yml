@@ -284,8 +284,8 @@
   waiting: review
 
 13450:
-  next: 'Mía, cierra #13370 (lista de tokens de color centrada en el aplicado, barra grid/lista fija). Develop, 2.21.0. CI en verde (02-12, se relanzó el check de milestone). Revisor: hirunatan (fair-review). Faltan capturas o vídeo. Al mergear, #13370 a Product review.'
-  waiting: review
+  next: 'Mía, cierra #13370. MERGEADA 21-12 (1f96e1c4f9). Pasar #13370 a Product review.'
+  status: done
 
 13306:
   next: 'sneko (externo, develop 2.21.0): undo único de tema/set. 03-12: pedida la opción A+ (tope 5 s + unir el ajuste tardío); arreglada, 2ª revisión y prueba con el MCP OK, aprobada pidiendo rebase. Rebasada 03-12. Falta aprobar los workflows, CI en verde y mergear (nosotras).'
@@ -461,11 +461,11 @@
   waiting: review
 
 13819:
-  next: 'Mía (DS tooltips #12545, piloto Task 1+2): tooltips DS en la cabecera del workspace y barras (develop 2.21.0). 18-12: Belén pide cambios (no ve los tooltips del nombre y del estado de guardado). 21-12: probado en ws1 sobre el head (6987145028): los dos salen; el del nombre solo si está cortado (R1 del plan). Comentario a Belén publicado 21-12. Belén de vacaciones: reasignada a Luis 21-12; su request changes sigue activo (hay que descartarlo o que Luis lo revise).'
+  next: 'Mía (DS tooltips cabecera). Cambios pedidos por Belén 18-12 (no salían los tooltips). 21-12: probada a mano, los dos funcionan; respuesta con capturas publicada por Eva. Esperando re-revisión de Belén.'
   waiting: review
 
 13822:
-  next: 'Mía (DS tooltips #12545): capas y páginas; truncated-text* pasa props extra. En revisión 16-12 (Luis, develop 2.21.0).'
+  next: 'Mía (DS tooltips capas/páginas). Aprobada por Belén. 21-12: rebasada (conflicto de truncated_text_test → versión de develop). Esperando a Luis (mensaje enviado).'
   waiting: review
 
 13830:
@@ -489,7 +489,7 @@
   waiting: me
 
 13847:
-  next: 'Mía (DS numeric #12379, Task 3): layout element + z-index con numeric-input*. Ready, superalex. Bot F1 arreglado (b4ef6e31f1); hilo respondido 21-12.'
+  next: 'Mía (DS numeric inputs). 21-12: rebasada 2 veces; test de restricciones adaptado al input DS (c0c2882673); team_container arreglado en develop (#13955). Asignada a Alex: mensaje enviado para revisar antes del jueves.'
   waiting: review
 
 13848:
@@ -509,8 +509,8 @@
   waiting: me
 
 13854:
-  next: 'Mía (DS modales #12543, piloto): puente dialog* + confirm y alert. Ready, elenatorro. 18-12: arreglo del cuerpo del modal DS (flex en vez de grid: sin hueco bajo diálogos sin pie, 8d277b5478); las 4 PRs apiladas rebasadas encima.'
-  waiting: review
+  next: 'Piloto de modales: CERRADA 21-12, sus commits entraron con el squash de #13877.'
+  status: done
 
 13860:
   next: 'Mía (DS menús #12544, tarea 1): selección con tick y secciones en el menú del DS. Ready 17-12, asignada a luisddm (21-12, Belén de vacaciones). Enseñar la captura a diseño antes de las áreas con tick.'
@@ -521,11 +521,11 @@
   waiting: review
 
 13867:
-  next: 'Mía (DS modales #12543, tarea 2): diálogos de equipo en dialog*, sobre #13854. Ready, elenatorro. Rebasada 18-12 sobre el arreglo del piloto. Confirmar anchos (crear equipo, webhook, restringidas → medium).'
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Elena (mensaje enviado).'
   waiting: review
 
 13868:
-  next: 'Mía (DS modales #12543, tarea 4): diálogos de ajustes en dialog*, sobre #13854. Ready, elenatorro. Rebasada 18-12 sobre el arreglo del piloto. Confirmar importar atajos → large.'
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Elena (mensaje enviado).'
   waiting: review
 
 13869:
@@ -537,19 +537,19 @@
   waiting: me
 
 13878:
-  next: 'Mía (DS modales #12543, tareas 4+5): suscripción y Nitrate (8 diálogos) en dialog*, sobre #13854. Draft 18-12, captura adjunta. Los de 548 → large (Eva). Ready 21-12, elenatorro.'
-  waiting: me
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Elena (mensaje enviado).'
+  waiting: review
 
 13879:
-  next: 'Mía (DS modales #12543, tarea 6 parte 1): librerías y plugins (6 diálogos) en dialog*, sobre #13854. Draft 18-12, captura adjunta. Ready 21-12, superalex.'
-  waiting: me
+  next: 'Mía (DS modales). 21-12: rebasada sobre develop solo con sus commits (el piloto entró con #13877). Esperando a Alex (mensaje enviado).'
+  waiting: review
 
 13881:
   next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto. 21-12: #13880 enlazada a mano (en staging el Closes no enlaza) y checks en verde.'
   waiting: review
 
 13741:
-  next: 'floscr (externo): unidades de tokens de dimensión. 21-12: fijada a tokenscript v0.6.0 (merge de interp#14, comprobado). Mergear nosotras cuando el CI esté en verde.'
+  next: 'floscr (externo): unidades de tokens de dimensión, fijada a tokenscript v0.6.0. 21-12: mergear en cuanto acabe el CI (vigilándolo).'
   status: doing
 
 13906:
