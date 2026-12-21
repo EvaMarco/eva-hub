@@ -461,7 +461,7 @@
   waiting: review
 
 13819:
-  next: 'Mía (DS tooltips #12545, piloto Task 1+2): tooltips DS en la cabecera del workspace y barras (develop 2.21.0). 18-12: Belén pide cambios (no ve los tooltips del nombre y del estado de guardado). 21-12: probado en ws1 sobre el head (6987145028): los dos salen; el del nombre solo si está cortado (R1 del plan). Comentario a Belén publicado 21-12; esperando su respuesta.'
+  next: 'Mía (DS tooltips #12545, piloto Task 1+2): tooltips DS en la cabecera del workspace y barras (develop 2.21.0). 18-12: Belén pide cambios (no ve los tooltips del nombre y del estado de guardado). 21-12: probado en ws1 sobre el head (6987145028): los dos salen; el del nombre solo si está cortado (R1 del plan). Comentario a Belén publicado 21-12. Belén de vacaciones: reasignada a Luis 21-12; su request changes sigue activo (hay que descartarlo o que Luis lo revise).'
   waiting: review
 
 13822:
@@ -513,11 +513,11 @@
   waiting: review
 
 13860:
-  next: 'Mía (DS menús #12544, tarea 1): selección con tick y secciones en el menú del DS. Ready 17-12, asignada a belen-albeza. Enseñar la captura a diseño antes de las áreas con tick.'
+  next: 'Mía (DS menús #12544, tarea 1): selección con tick y secciones en el menú del DS. Ready 17-12, asignada a luisddm (21-12, Belén de vacaciones). Enseñar la captura a diseño antes de las áreas con tick.'
   waiting: review
 
 13861:
-  next: 'Mía (DS menús #12544, piloto): menús del historial con el menú del DS. Ready 17-12, asignada a belen-albeza.'
+  next: 'Mía (DS menús #12544, piloto): menús del historial con el menú del DS. Ready 17-12, asignada a luisddm (21-12, Belén de vacaciones).'
   waiting: review
 
 13867:
