@@ -461,7 +461,7 @@
   waiting: review
 
 13819:
-  next: 'Mía (DS tooltips #12545, piloto Task 1+2): tooltips DS en la cabecera del workspace y barras. En revisión 16-12 (Luis, develop 2.21.0).'
+  next: 'Mía (DS tooltips #12545, piloto Task 1+2): tooltips DS en la cabecera del workspace y barras (develop 2.21.0). 18-12: Belén pide cambios (no ve los tooltips del nombre y del estado de guardado). 21-12: probado en ws1 sobre el head (6987145028): los dos salen; el del nombre solo si está cortado (R1 del plan). Comentario a Belén publicado 21-12; esperando su respuesta.'
   waiting: review
 
 13822:
@@ -545,5 +545,5 @@
   waiting: me
 
 13881:
-  next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto.'
-  waiting: review
+  next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto. 21-12: CI en rojo por Require Linked Issue (en staging el Closes no enlaza): enlazar #13880 a mano en Development y relanzar.'
+  waiting: me
