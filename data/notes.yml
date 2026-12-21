@@ -292,7 +292,7 @@
   status: doing
 
 13377:
-  next: 'floscr (externo): renombrado de tokens. Revisada (F1 pin, F2 nombre con !) pero aparcada hasta que se mergee tokenscript-interpreter#8. Nada publicado.'
+  next: 'floscr (externo): renombrado de tokens. Aparcada hasta que se mergee tokenscript-interpreter#8 (cambios pedidos 10-12 por rendimiento, sin respuesta a 21-12). Luego: revisar con el pin nuevo, F2 run-cases!, F5 del modal.'
   status: waiting
 
 13474:
@@ -369,7 +369,7 @@
   status: done
 
 13716:
-  next: 'Cierra #13715 (serie uuid-assert, migración 0033-v3 + guarda de ciclos). 15-12: F1 y F2 del bot arreglados (0d1398b911, raíz stub reparada con make-root-shape + ids ya revisados en validate), respondidos y pusheados. Esperando CI y revisión.'
+  next: 'Cierra #13715 (serie uuid-assert). 21-12: Frontend Tests falló por el test flaky de persistencia (no es de la PR), job relanzado. Esperando CI y revisión.'
   waiting: review
 
 13674:
@@ -546,4 +546,56 @@
 
 13881:
   next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto. 21-12: #13880 enlazada a mano (en staging el Closes no enlaza) y checks en verde.'
+  waiting: review
+
+13741:
+  next: 'floscr (externo): unidades de tokens de dimensión. 21-12: fijada a tokenscript v0.6.0 (merge de interp#14, comprobado). Mergear nosotras cuando el CI esté en verde.'
+  status: doing
+
+13906:
+  next: 'pabloalba: el main pegado sobre otro main pierde el flag de raíz (cierra #13697). APROBADA 21-12 con nota F1 (los pasos de #13697 no son el caso arreglado). Pablo mergea.'
+  status: done
+
+13918:
+  next: 'Mía, clase 34 (import con un fichero que falla). Cierra #13937. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13919:
+  next: 'Mía, clase 33 (filtro Inkeep en Firefox). no issue required. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13920:
+  next: 'Mía, clase 50 (zoom del visor sin boards). Cierra #13938. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13921:
+  next: 'Mía, clase 78 (añadir color con ref de librería). Cierra #13384. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13922:
+  next: 'Mía, clase 52 (releasePointerCapture). no issue required. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13923:
+  next: 'Mía, clase 955 (avatar con canvas bloqueado). Cierra #13939. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13924:
+  next: 'Mía, clase 8 (no reportar bucles de 1 vuelta). no issue required. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13925:
+  next: 'Mía, clase 64 (removeChild con traductores/extensiones). Cierra #13940. staging 2.20.1. Falta probar a mano con Chrome Translate. Esperando revisión.'
+  waiting: review
+
+13928:
+  next: 'Mía, clase 10 (fichero con tokens sin tokens-status). Cierra #13941. staging 2.20.1. Esperando revisión.'
+  waiting: review
+
+13935:
+  next: 'Mía: tests de persistencia ignoran peticiones de fuera del test (flaky). no issue required. CI en verde; mirar en los logs si sale «request from outside the test ignored» para confirmar la causa.'
+  waiting: review
+
+13936:
+  next: 'Mía, clase 274 (path con flags de arco inválidos): mensaje con sentido + 400 de validación, como pidió backend. no issue required. 21-12: segundo commit pendiente de push de Eva.'
   waiting: review
