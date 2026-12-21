@@ -545,5 +545,5 @@
   waiting: me
 
 13881:
-  next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto. 21-12: CI en rojo por Require Linked Issue (en staging el Closes no enlaza): enlazar #13880 a mano en Development y relanzar.'
-  waiting: me
+  next: 'Mía (cierra #13880): los diálogos de permisos de plugins aceptaban con cualquier tecla; ahora solo Enter + test unitario. Abierta 18-12 (staging, 2.20.1). Sin revisor: lo asigna quien lleva el reparto. 21-12: #13880 enlazada a mano (en staging el Closes no enlaza) y checks en verde.'
+  waiting: review
