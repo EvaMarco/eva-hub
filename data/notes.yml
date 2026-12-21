@@ -79,8 +79,8 @@
   status: hidden
 
 12198:
-  next: 'WEBERRUSS-Studio (externo). 09-12: rebase + icon-button* resueltos; probada a mano. Request changes: F1 Shift+H en Inspect cambia el estado, F2 el test nuevo falla (watch-events es async); F3 SCSS opcional. Esperando al autor.'
-  status: waiting
+  next: 'WEBERRUSS-Studio (externo). Aprobada 16-12; MERGEADA (squash) 21-12 (9ef1ba5f8d). Falta: #12259 a Product review.'
+  status: done
 
 13237:
   next: 'Mía (#13223, tooltip en nombres de librería cortados). Mergeada 24-11 (aprobada por hirunatan). Falta pasar #13223 a Product review.'
