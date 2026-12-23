@@ -557,7 +557,7 @@
   waiting: review
 
 13928:
-  next: 'Mía, clase 10 (fichero con tokens sin tokens-status). Cierra #13941. staging 2.20.1. Esperando revisión.'
+  next: 'Mía, clase 10 (fichero con tokens sin tokens-status). Cierra #13941. staging 2.20.1. 22-12: arreglados los tres puntos de la revisión (c08c417f3d), CI en verde. Falta la segunda revisión.'
   waiting: review
 
 13935:
@@ -577,16 +577,19 @@
   status: done
 
 13958:
-  next: 'Externa (minwookshin, Closes #13900): tooltips del DS sin pointer-events. Aprobada 21-12, CI lanzado (ci:run + runs aprobados). Mergear con CI verde.'
+  next: 'Externa (minwookshin, Closes #13900): tooltips del DS sin pointer-events. Aprobada, commit firmado, caso de QA probado 23-12. CI en rojo solo por el test de «Source Sans Pro» que falla en develop: relanzar cuando entre el arreglo (#14002 o #13598) y mergear.'
   waiting: ci
+  status: waiting
 
 13959:
-  next: 'Externa (minwookshin, Closes #13901): Enter activa el botón enfocado. 21-12: pedidos cambios (F1: solo con :focus-visible, si no rompe Enter tras click de ratón). CI sin lanzar.'
+  next: 'Externa (minwookshin, Closes #13901): Enter activa el botón enfocado. 23-12, 2ª revisión: F1 resuelto; F2 pedido: Enter en «Post» crea el comentario dos veces. Milestone 2.21.0 puesto. Esperando al autor; después relanzar CI.'
   waiting: other
+  status: waiting
 
 13821:
-  next: 'Externa (samuelmbabhazi, Closes #13739): findByName/findById de fuentes prefieren coincidencia exacta. Aprobada 21-12, milestone 2.21.0 (PR + issue), CI lanzado. Mergear con CI verde.'
+  next: 'Externa (samuelmbabhazi, Closes #13739): fuentes de plugins por coincidencia exacta. Aprobada, commit firmado, workflows aprobados 23-12. CI en rojo solo por el test de «Source Sans Pro» de develop: relanzar cuando entre el arreglo (#14002 o #13598) y mergear.'
   waiting: ci
+  status: waiting
 
 12525:
   next: 'Externa (J21NIANYI): export de fichero en plugins vía export jobs (+254/−29). Asignada a niwinz; pendiente de revisar (la más grande de las de frontend).'
@@ -594,4 +597,18 @@
 
 13504:
   next: 'floscr: sets de tokens de librería leídos solo al usarse. Se la queda Alonso (21-12); nuestra revisión no se publicó (se la pasé a él).'
+  status: hidden
+
+13814:
+  next: 'Externa (VVege, Closes #13742): enlaces compartidos sin &section. 23-12: cambios pedidos (F1: faltan tests; F2 opcional). Milestone 2.21.0 puesto. Al volver el autor: título con emoji, lanzar CI. También asignada a niwinz.'
+  waiting: other
+  status: waiting
+
+13997:
+  next: 'Componentes: las copias siguen a su main (+50k líneas). Revisada 22-12, comentarios ya pasados al autor. 23-12: con conflictos y CI en rojo. Esperando sus cambios.'
+  waiting: other
+  status: waiting
+
+13742:
+  next: 'Se sigue en la PR #13814'
   status: hidden

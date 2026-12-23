@@ -29,32 +29,36 @@
   - https://gist.github.com/EvaMarco/7eccec3e339ca27db4694366b713b0e8
   note: 'Enlace a los planes añadido a la épica #12375 (21-12). Planes de los 8 grupos actualizados a 21-12 (sección Status) y publicados en gist secreto; tablas de PRs de las issues de grupo al día; grupos empezados asignados a Eva e In progress. Nota para Luis redactada (resumen por grupo, PRs suyas aprobadas por Belén pendientes de merge, bloqueos de diseño). Grupos sin plan (#12546 #12547 #12548 #12695 #12549) los planifica él.'
 
+- title: 'Import: un .penpot con el zip dañado da un error genérico (#13989)'
+  status: todo
+  added: '2026-12-23'
+  links:
+  - '#13989'
+  note: 'Para después de vacaciones, 2.20.1. Encontrado en la QA de #13937, junto a #13988 (ya mergeada).'
+
+
 - title: 'Cerrar la 2.21 antes de vacaciones (jueves 24-12)'
   status: doing
   added: '2026-12-21'
   items:
   - '21-12 mergeadas: #13741 #13918 #13921 #13663 #13846 #13848 #13860 #13861 #13784; #13385 cerrada (cubierta por #13921)'
-  - 'Pendientes de CI para mergear: #13924 (flaky relanzados), #13958, #13821 (externas aprobadas); #13852 tras el push'
+  - '22-12 mergeadas: #13425 #13546 #13716 #13819 #13822 #13847 #13852 #13867 #13868 #13881 #13915 #13919 #13924 #13925 #13936, y #13377 (de floscr)'
+  - '23-12 mergeadas en staging: #13990 (cierra #13988) y #13922'
+  - 'develop en rojo desde el 22-12 por un test de fuentes («Source Sans Pro»): lo arreglan #14002, #13598 y #13751; acordar cuál entra primero'
+  - 'Pendientes de mergear: #13958 y #13821 (externas aprobadas), relanzar su CI cuando develop esté en verde'
+  - 'Esperando: #13928 (segunda revisión), #13959 y #13814 (externas, cambios pedidos)'
   - 'Mensajes a revisores enviados: Luis (#13663 #13546 #13822 #13846 #13848 #13860 #13861), Elena (#13784 #13852 #13867 #13868 #13878), Alex (#13847 #13879), Belén (#13819)'
   - '#13654: se la queda Andrés (asignada a hirunatan)'
-  - '#13915 sin asignar (tooling, no es de la 2.21)'
   - '21-12: PRs de Elena reasignadas: #13867 #13868 #13878 → Alex, #13784 #13852 → Luis'
-  note: 'Fuera de la 2.21: #13377 (espera interp#8), #13267 (estructura de fichero, en discusión). #13742 la lleva niwinz (#13814, externa).'
+  note: 'No empezar nada nuevo antes de vacaciones: solo revisar y mergear. Fuera de la 2.21: #13267 (estructura de fichero, en discusión). #13742 va en la #13814 (externa).'
 
-- title: 'Errores de producción 21-12: PRs abiertas por clase'
+- title: 'Errores de producción 21-12: queda #13928 y marcar las clases'
   status: waiting
   waiting: review
   added: '2026-12-21'
   links:
-  - '#13919'
-  - '#13920'
-  - '#13922'
-  - '#13923'
-  - '#13924'
-  - '#13925'
   - '#13928'
-  - '#13936'
-  note: 'Clases enlazadas a sus PRs en la herramienta (sin marcar arregladas). Mensajes enviados a plugins (918, 85, 22, 945, 110) y backend (274). Al mergear y salir: marcar arregladas y borrar los worktrees tmp/wt-*. Pendiente: informe 48-B (cadena de padres cíclica) al equipo de componentes.'
+  note: 'Mergeadas: #13919 #13920 #13922 #13923 #13924 #13925 #13936. Clases enlazadas a sus PRs en la herramienta (sin marcar arregladas). Mensajes enviados a plugins (918, 85, 22, 945, 110) y backend (274). Al mergear y salir: marcar arregladas y borrar los worktrees tmp/wt-*. Pendiente: informe 48-B (cadena de padres cíclica) al equipo de componentes.'
 
 - title: 'Grupo DS modales (#12543)'
   status: doing
